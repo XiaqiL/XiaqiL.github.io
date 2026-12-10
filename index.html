@@ -41,6 +41,30 @@
 @media(max-width:370px){.garden{min-height:195px}h1{font-size:48px}.education{flex-direction:column;gap:3px}.school-divider{display:none}.social-links{gap:20px}.interests ul{gap:6px}.interests li{font-size:12px}.weather-options button{font-size:16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.mushrooms{animation:none}.spore{display:none}.mushrooms.nudged{animation:none;filter:brightness(1.12)}}
 </style>
+
+<style id="compact-layout">
+@media (min-width: 761px) {
+  .topline { height: 40px; }
+  .wordmark { padding: 0; }
+  .wordmark img { width: 23px; height: 26px; }
+
+  main { padding: 4px 0; gap: 4px; }
+  .garden {
+    height: clamp(220px, calc(100svh - 340px), 540px);
+  }
+
+  h1 { margin: 0 0 8px; }
+  .interests { margin-top: 10px; }
+  .interests h2 { margin-bottom: 7px; }
+  .social-links { margin-top: 10px; }
+
+  footer {
+    min-height: 64px;
+    padding: 8px 65px;
+  }
+}
+</style>
+
 </head>
 <body data-weather="sun">
   <div class="paper-grain" aria-hidden="true"></div><canvas id="weather" aria-hidden="true"></canvas>

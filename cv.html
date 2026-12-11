@@ -11,6 +11,7 @@
   <link rel="stylesheet" href="assets/css/cv.css?v=org-links-1">
   <script defer src="assets/blog/gallery/footprints.js"></script>
   <script defer src="assets/js/cv.js?v=org-links-1"></script>
+  <script defer src="assets/js/cv-skier.js"></script>
 </head>
 <body>
 <a class="skip" href="#main" data-fr="Aller au contenu">Skip to content</a>
@@ -36,8 +37,42 @@
               <stop stop-color="#aa8263"/><stop offset=".31" stop-color="#84684c"/>
               <stop offset=".65" stop-color="#987255"/><stop offset="1" stop-color="#81694d"/>
             </linearGradient>
+            <mask id="skier-clearance" maskUnits="userSpaceOnUse" x="0" y="0" width="100%" height="100%">
+              <rect width="100%" height="100%" fill="white"/>
+              <g fill="black" class="skier-year-gaps"></g>
+            </mask>
           </defs>
           <path class="ridge" stroke="url(#ink)"></path>
+          <g class="skier-scene" visibility="hidden" aria-hidden="true" focusable="false"
+             pointer-events="none" mask="url(#skier-clearance)">
+            <g class="skier-pose" fill="none" stroke="#484139" stroke-width="1.05"
+               stroke-linecap="round" stroke-linejoin="round" opacity=".92">
+              <g class="skier-spray" fill="#fffbed" stroke="#b3a793" stroke-width=".4">
+                <ellipse rx="1.2" ry=".7"/><ellipse rx=".85" ry=".62"/><ellipse rx=".65" ry=".5"/>
+              </g>
+              <!-- Two ash runners. Their midpoint is the point of contact with the ridge. -->
+              <path d="M-12 -1.6 Q-2 -.8 9 -1.8 Q12 -2 13.3 -3.4" stroke="#81786a" stroke-width=".85"/>
+              <path d="M-13 -.6 Q-7 .2 0 0 L10.8 -.2 Q14 -.3 15.6 -2.7" stroke-width="1.35"/>
+              <g class="skier-rider">
+                <!-- Rear pole, bent knees and the two boot cuffs. -->
+                <path d="M-3.7 -14.1 L-14.4 -.8 M-14.6 -3.3 l2.2 1" stroke="#797165" stroke-width=".82"/>
+                <path d="M-4.1 -13 Q-2 -10.6 1 -8.7 L-5 -3.3 L-2 -2.4 L-6.8 -2.4 Q-7.9 -2.8 -7.3 -4.5 L-3.8 -8.6 L-7 -11.2Z" fill="#c7c0b3" stroke-width=".85"/>
+                <path d="M-4.6 -13 L1.3 -13 Q3.3 -11 4.5 -8.3 L.8 -3.5 L-.5 -2.7 L-2.9 -3.5 L.4 -8.1 L-4.5 -10.2Z" fill="#f3eddf"/>
+                <path d="M-2.9 -4 L-.1 -3.5 L1 -2.2 Q4.7 -2.2 4.6 -.7 L-3.7 -.7Z" fill="#5b5349" stroke-width=".8"/>
+                <!-- A belted wool jacket, a turned profile and a short swept bob. -->
+                <path d="M-.9 -22.6 Q-3.4 -20.6 -4.5 -17.9 L-7.2 -13.1 Q-4.3 -11 0 -12 L3.7 -18.4 L3.9 -20.4Z" fill="#f8f2e7"/>
+                <path d="M-5.8 -14.3 Q-3.5 -12.9 -.4 -13.5" stroke-width=".7"/>
+                <path d="M.8 -25.6 Q.7 -29.3 4.4 -29.1 Q7 -29.2 7.3 -26.6 L8.6 -25.1 L7.4 -24.8 Q7.1 -22.6 5.2 -23 L4.6 -21.2 L1.5 -22.4Z" fill="#f7f0e2" stroke-width=".88"/>
+                <path d="M7.2 -27.6 Q5.6 -26.6 4.2 -27 Q4.5 -24.5 2.8 -22.9 Q.4 -22.6 -1.7 -23.8 L-.5 -24.6 L-2.3 -25 Q-.8 -25.8 -.6 -27.6 Q.2 -31.8 4.5 -30.9 Q6.8 -30.4 7.2 -27.6Z" fill="#484139" stroke-width=".75"/>
+                <path d="M.1 -26.1 Q.1 -28.3 2 -29.4" stroke="#e6ded0" stroke-width=".6"/>
+                <path class="skier-scarf" d="M1.5 -22.3 Q-2.7 -21.1 -6.5 -23.5 Q-11 -26.3 -15 -23.8 Q-11.3 -25 -7 -21.8 Q-2.8 -19.2 1.7 -21Z" fill="#61584e" stroke-width=".7"/>
+                <path d="M.4 -23 Q2.5 -21.8 5 -22.9 L5 -21.5 Q2.7 -20.1 -.4 -21.8Z" fill="#e1dacc" stroke-width=".8"/>
+                <path d="M2.3 -20.1 L1.6 -16.8 Q3.3 -16.3 6.4 -16.9 L7 -15 Q3.4 -13.6 -.6 -14.4 Q-2.2 -15 -.9 -19.3" fill="#f8f2e7"/>
+                <path d="M6.5 -16.6 Q8.7 -18.2 9 -16.4 Q8.9 -15 7 -15Z" fill="#514a40" stroke-width=".75"/>
+                <path d="M8.4 -16.8 L-4.5 -.1 M-4.4 -2.7 l2.1 1.3" stroke-width=".83"/>
+              </g>
+            </g>
+          </g>
           <g class="years"></g>
           <g class="connections"></g>
         </svg>

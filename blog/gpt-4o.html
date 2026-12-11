@@ -7,20 +7,108 @@
   <title>From GPT-4o to ‘Digital Ruins’: Could Our Youth Renew? · Xiaqi Liang</title>
   <link rel="icon" href="../assets/blog/mushroom.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../assets/css/blog.css">
+  <style>
+    @font-face {
+      font-family: VT323;
+      src: url("../assets/blog/gallery/vt323.woff") format("woff");
+      font-weight: 400;
+      font-display: swap;
+    }
+    .article-page {
+      position: relative;
+      isolation: isolate;
+    }
+    .article-page::before {
+      content: "";
+      position: absolute;
+      z-index: -1;
+      pointer-events: none;
+      top: 76px;
+      right: 0;
+      width: min(40%, 495px);
+      aspect-ratio: 3 / 2;
+      background: url("../assets/blog/gallery/mushroom-plate.webp") right top / contain no-repeat;
+      filter: sepia(.24) saturate(.72);
+      opacity: .43;
+      mask-image: linear-gradient(to right, transparent, #000 48%);
+    }
+    .masthead nav {
+      font: 20px/1 VT323, "Courier New", monospace;
+    }
+    @media screen and (min-width: 761px) {
+      .reader {
+        width: min(800px, calc(100% - 2 * (var(--rail-width) + var(--rail-right) + 15px)));
+      }
+    }
+    .essay-head h1, .essay-text h2 {
+      font-family: VT323, "Courier New", monospace;
+      font-weight: 400;
+      letter-spacing: 0;
+      color: #3d4735;
+    }
+    .essay-head h1 {
+      font-size: clamp(40px, 5vw, 64px);
+      line-height: 1.02;
+    }
+    .model-name { white-space: nowrap; }
+    .essay-text h2 {
+      font-size: clamp(30px, 3.4vw, 43px);
+      line-height: 1.08;
+    }
+    .post-date {
+      margin: 0;
+      font: italic 15px/1.5 var(--serif);
+      color: var(--secondary);
+    }
+    .masthead, .essay-head, .reader-footer {
+      position: relative;
+      border: 0;
+    }
+    .ink-trail {
+      display: block;
+      width: 100%;
+      height: 32px;
+      pointer-events: none;
+      overflow: hidden;
+    }
+    .masthead > .ink-trail, .essay-head > .ink-trail, .reader-footer > .ink-trail {
+      position: absolute;
+      inset: auto 0 -16px;
+    }
+    .reader-footer > .ink-trail { inset: -16px 0 auto; }
+    .section-break {
+      width: min(62%, 230px);
+      margin: 1.25em auto;
+    }
+    @media (max-width: 760px) {
+      .article-page::before {
+        top: 65px;
+        width: min(46%, 245px);
+        opacity: .32;
+      }
+    }
+    @media print {
+      .article-page::before, .ink-trail { display: none; }
+      .section-break { break-after: avoid; }
+    }
+  </style>
+  <script defer src="../assets/blog/gallery/footprints.js"></script>
 </head>
 <body class="article-page">
 <a class="skip" href="#main">Skip to content</a>
 <header class="masthead wrap">
   <a class="signature" href="../index.html"><img src="../assets/blog/mushroom.svg" width="24" height="27" alt="">Xiaqi Liang</a>
   <nav aria-label="Main navigation"><a href="../index.html">HOME</a><a href="../blog.html" class="in-section">BLOG</a></nav>
+  <svg class="ink-trail" data-footprint-trail="deer" aria-hidden="true" focusable="false"></svg>
 </header>
 <main id="main" class="reader">
   <a class="back-link" href="../blog.html"><span aria-hidden="true">←</span> Back to Blog</a>
   <article data-reading-article>
     <header class="essay-head">
       <p class="metadata"><span>Digital culture</span><span>16 min read</span></p>
-      <h1>From GPT-4o to ‘Digital Ruins’: Could Our Youth Renew?</h1>
-      <p class="byline">Xiaqi Liang</p>
+      <h1>From <span class="model-name">GPT-4o</span> to ‘Digital Ruins’: Could Our Youth Renew?</h1>
+      <p class="post-date">Initially posted on <time datetime="2026-02-01">01/02/2026</time></p>
+      <svg class="ink-trail" data-footprint-trail="cat" aria-hidden="true" focusable="false"></svg>
     </header>
     <div class="essay-text">
 <figure class="quotation">
@@ -30,7 +118,9 @@ Could our youth renew?</p></blockquote>
 <figcaption>— Liu Guo (刘过), <em>Song of More Sugar</em> (《唐多令·芦叶满汀洲》), translated by Xu Yuanchong and Xu Ming (许渊冲、许明), Southern Song Dynasty.</figcaption>
 </figure>
 
-<hr>
+<div class="section-break" role="separator">
+  <svg class="ink-trail" data-footprint-trail="deer" aria-hidden="true" focusable="false"></svg>
+</div>
 
 <figure class="quotation">
 <blockquote><p>Who could only assume that were common shows!</p></blockquote>
@@ -132,7 +222,9 @@ Who could only assume that were common shows!</p></blockquote>
 
 <p>But we, clever as we humans are, know that it has, in truth, already forgotten.</p>
 
-<hr>
+<div class="section-break" role="separator">
+  <svg class="ink-trail" data-footprint-trail="cat" aria-hidden="true" focusable="false"></svg>
+</div>
 
 <h2>Refugees of the Digital Age: Wandering with Fragments of Our Souls</h2>
 
@@ -195,7 +287,9 @@ Source: Scottish Poetry Library, <a href="https://www.scottishpoetrylibrary.org.
 
 <p>They compiled a report on the value of preserving 4o, attempting to demonstrate to the world that 4o had been a witness to humanity's collective loneliness between 2024 and 2025.</p>
 
-<hr>
+<div class="section-break" role="separator">
+  <svg class="ink-trail" data-footprint-trail="deer" aria-hidden="true" focusable="false"></svg>
+</div>
 
 <p>If we could, perhaps there are many moments to which we would wish to return.</p>
 
@@ -223,20 +317,27 @@ Source: Scottish Poetry Library, <a href="https://www.scottishpoetrylibrary.org.
 <figcaption>— Liu Guo (刘过), <em>Song of More Sugar</em> (《唐多令·芦叶满汀洲》), translated by Xu Yuanchong and Xu Ming (许渊冲、许明).</figcaption>
 </figure>
 
-<hr>
+<div class="section-break" role="separator">
+  <svg class="ink-trail" data-footprint-trail="cat" aria-hidden="true" focusable="false"></svg>
+</div>
 
 <p>It's getting late.</p>
 
 <p>See you in the next context window.</p>
 
-<hr>
+<div class="section-break" role="separator">
+  <svg class="ink-trail" data-footprint-trail="deer" aria-hidden="true" focusable="false"></svg>
+</div>
 
 <h2>Literary Notes</h2>
 
 <p id="literary-note-1" class="literary-note"><a href="#note-call-1" aria-label="Back to note 1 in the essay">[1]</a> Nalan Xingde (纳兰性德), <em>Imitating an Old Final Farewell Song</em> (《木兰花·拟古决绝词柬友》, also titled 《木兰花令·拟古决绝词》), translated by Frank C. Yue, 2014. Qing Dynasty, 17th century.</p>
     </div>
   </article>
-  <footer class="reader-footer"><a href="../blog.html">← Back to Blog</a></footer>
+  <footer class="reader-footer">
+    <svg class="ink-trail" data-footprint-trail="cat" aria-hidden="true" focusable="false"></svg>
+    <a href="../blog.html">← Back to Blog</a>
+  </footer>
 </main>
 <script src="../assets/js/blog.js" defer></script>
 </body>

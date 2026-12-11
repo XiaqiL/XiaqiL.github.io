@@ -162,6 +162,55 @@ footer > .woodland-footprint-trail { top:-15.5px; }
 @media (max-width:760px) { .page > footer { padding-top:21px; } }
 </style>
 <!-- WOODLAND FOOTPRINT STYLE END -->
+<!-- XIAQI SPEECH BUBBLE STYLE START -->
+<style id="xiaqi-speech-bubble-style">
+/* Pronunciation aside: the inline trigger inherits the original pixel lettering. */
+#xiaqi-name {
+  font:inherit; color:inherit; letter-spacing:inherit; cursor:pointer;
+  -webkit-tap-highlight-color:transparent;
+}
+#xiaqi-name:focus-visible { outline:1px dashed #737e65; outline-offset:5px; border-radius:3px; }
+.xiaqi-bubble {
+  position:absolute; z-index:12; box-sizing:border-box;
+  width:316px; max-width:calc(100vw - 32px); margin:0;
+  padding:15px 19px 13px;
+  background:#faf3e2; color:#53604b; border:1.2px solid #7d896f;
+  border-radius:23px 29px 21px 26px / 19px 24px 28px 22px;
+  font:14px/1.5 'Segoe Print','Bradley Hand','Noteworthy','Comic Sans MS',cursive;
+  font-weight:400; letter-spacing:0; text-align:left;
+  pointer-events:none; visibility:hidden; opacity:0;
+  transform:translateY(5px) scale(.98); transform-origin:var(--tail-x, 34px) bottom;
+  transition:opacity 160ms ease, transform 180ms ease, visibility 0s linear 180ms;
+}
+.xiaqi-bubble::after {
+  content:''; position:absolute; left:calc(var(--tail-x, 34px) - 6px); bottom:-8px;
+  width:12px; height:14px; background:#faf3e2;
+  border-left:1.2px solid #7d896f; border-bottom:1.2px solid #7d896f;
+  border-radius:0 0 0 3px; transform:rotate(-30deg) skewY(-12deg);
+}
+.xiaqi-bubble p { margin:0; }
+.xiaqi-bubble p + p { margin-top:9px; }
+.xiaqi-bubble strong { font-weight:700; }
+.xiaqi-bubble .xiaqi-aside { font-size:12px; font-style:italic; color:#7c816c; }
+.xiaqi-bubble[data-open="true"] {
+  visibility:visible; opacity:1; transform:translateY(0) scale(1);
+  transition-delay:0s;
+}
+/* A below-name fallback keeps the aside on screen in short, zoomed viewports. */
+.xiaqi-bubble[data-side="below"] { transform-origin:var(--tail-x, 34px) top; }
+.xiaqi-bubble[data-side="below"]::after {
+  top:-8px; bottom:auto; transform:rotate(150deg) skewY(-12deg);
+}
+body.london-active .xiaqi-bubble { visibility:hidden; opacity:0; }
+@media (max-width:480px) {
+  .xiaqi-bubble { width:288px; padding:13px 16px 12px; font-size:13px; }
+  .xiaqi-bubble .xiaqi-aside { font-size:11.5px; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .xiaqi-bubble, .xiaqi-bubble[data-open="true"] { transition:none; transform:none; }
+}
+</style>
+<!-- XIAQI SPEECH BUBBLE STYLE END -->
 </head>
 <body data-weather="sun">
   <div class="paper-grain" aria-hidden="true"></div><canvas id="weather" aria-hidden="true"></canvas>
@@ -178,7 +227,12 @@ footer > .woodland-footprint-trail { top:-15.5px; }
         <div id="spores" aria-hidden="true"></div>
         </section>
       <section class="introduction" aria-labelledby="name">
-        <h1 id="name">Xiaqi Liang<span class="name-dot">.</span></h1>
+        <h1 id="name"><span id="xiaqi-name" role="button" tabindex="0" aria-controls="xiaqi-pronunciation" aria-describedby="xiaqi-pronunciation" aria-expanded="false">Xiaqi</span> Liang<span class="name-dot">.</span></h1>
+        <div id="xiaqi-pronunciation" class="xiaqi-bubble" role="tooltip" data-open="false">
+          <p>For English speakers, just call me “<strong>Char-chie</strong>”.</p>
+          <p>For French speakers, just pronounce it as it is — you usually get it right!</p>
+          <p class="xiaqi-aside">(I still don't know why.)</p>
+        </div>
         <p class="education"><a href="https://www.imperial.ac.uk/" target="_blank" rel="noopener noreferrer">Imperial College London</a><span class="school-divider" aria-hidden="true">·</span><a href="https://www.polytechnique.edu/" target="_blank" rel="noopener noreferrer">École Polytechnique</a></p>
         <section class="interests" aria-labelledby="interests-title">
           <h2 id="interests-title" class="small-label">RESEARCH INTERESTS</h2>
@@ -691,5 +745,92 @@ footer > .woodland-footprint-trail { top:-15.5px; }
 
 </script>
 <!-- WOODLAND FOOTPRINT SCRIPT END -->
+<!-- XIAQI SPEECH BUBBLE SCRIPT START -->
+<script id="xiaqi-speech-bubble-script">
+(() => {
+  'use strict';
+  const trigger = document.getElementById('xiaqi-name');
+  const bubble = document.getElementById('xiaqi-pronunciation');
+  if (!trigger || !bubble) return;
+  const container = bubble.offsetParent;
+  const touchLayout = matchMedia('(hover: none)');
+  let hovered = false, pinned = false, keyboardFocus = false;
+  let dismissed = false, frame = 0;
+
+  function place() {
+    if (!container) return;
+    const name = trigger.getBoundingClientRect();
+    const parent = container.getBoundingClientRect();
+    const width = bubble.offsetWidth, height = bubble.offsetHeight;
+    const viewport = document.documentElement.clientWidth;
+    const target = name.left + name.width * .55;
+    const left = Math.max(16, Math.min(target - 34, viewport - width - 16));
+    const above = name.top - height - 17;
+    const side = above >= 12 ? 'above' : 'below';
+    bubble.dataset.side = side;
+    bubble.style.left = `${left - parent.left}px`;
+    bubble.style.top = `${(side === 'above' ? above : name.bottom + 17) - parent.top}px`;
+    bubble.style.setProperty('--tail-x', `${Math.max(22, Math.min(width - 22, target - left))}px`);
+  }
+
+  function update() {
+    const open = !dismissed && (hovered || pinned || keyboardFocus);
+    if (open) place();
+    bubble.dataset.open = String(open);
+    trigger.setAttribute('aria-expanded', String(open));
+  }
+  function schedulePlacement() {
+    if (bubble.dataset.open !== 'true' || frame) return;
+    frame = requestAnimationFrame(() => { frame = 0; place(); });
+  }
+  function close() {
+    hovered = pinned = keyboardFocus = false;
+    dismissed = true;
+    update();
+  }
+
+  trigger.addEventListener('pointerenter', event => {
+    if (event.pointerType !== 'mouse') return;
+    hovered = true; dismissed = false; update();
+  });
+  trigger.addEventListener('pointerleave', event => {
+    if (event.pointerType !== 'mouse') return;
+    hovered = false; update();
+  });
+  trigger.addEventListener('focus', () => {
+    keyboardFocus = trigger.matches(':focus-visible');
+    dismissed = false; update();
+  });
+  trigger.addEventListener('blur', () => {
+    keyboardFocus = false; pinned = false; update();
+  });
+  trigger.addEventListener('click', event => {
+    if (event.pointerType === 'touch' || event.pointerType === 'pen' || touchLayout.matches) {
+      pinned = !pinned; hovered = keyboardFocus = false; dismissed = false; update();
+    }
+  });
+  trigger.addEventListener('keydown', event => {
+    if (event.key === 'Enter' || event.key === ' ') {
+      event.preventDefault();
+      const wasOpen = bubble.dataset.open === 'true';
+      pinned = !wasOpen; keyboardFocus = hovered = false; dismissed = wasOpen; update();
+    }
+  });
+  document.addEventListener('pointerdown', event => {
+    if (!trigger.contains(event.target) && bubble.dataset.open === 'true') close();
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && bubble.dataset.open === 'true') close();
+  });
+  window.addEventListener('resize', schedulePlacement, {passive:true});
+  window.addEventListener('scroll', schedulePlacement, {passive:true});
+  if ('ResizeObserver' in window) {
+    const observer = new ResizeObserver(schedulePlacement);
+    observer.observe(trigger); observer.observe(bubble); observer.observe(container);
+  }
+  if (document.fonts) document.fonts.ready.then(schedulePlacement);
+})();
+</script>
+<!-- XIAQI SPEECH BUBBLE SCRIPT END -->
 </body>
 </html>

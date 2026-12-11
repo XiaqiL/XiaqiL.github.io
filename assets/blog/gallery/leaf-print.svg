@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="96" viewBox="0 0 160 96">
+  <defs>
+    <!-- Small cut-paper sprigs and a woodland flower, printed in two tones. -->
+    <g id="sprig" fill="#ecebd7">
+      <path d="M1 22Q14 5 35-6" fill="none" stroke="#ecebd7" stroke-width="1.6"/>
+      <path d="M5 17Q-1 6 2 0q8 6 6 13M12 9Q9-3 15-9q5 8 1 16M19 4q0-12 8-17 1 10-5 15M28-2q3-10 12-12-2 8-9 12M8 15q10-2 15 2-8 6-16 1M16 8q11-3 17 1-7 6-17 2M23 3q10-5 17-2-5 7-16 6"/>
+    </g>
+    <g id="bloom">
+      <path fill="#f3eed9" d="M0-3c-6-4-4-9-.8-8.8 2.3.2 3.2 3.9 2.4 7.6C5.4-10 10-10 11-7.5c1.1 3.1-3.1 5.2-7.3 5.8C10.8-2.7 14 1.2 11.6 3.9 9.2 6.4 5 3.6 2.7.7c4.2 6 2.5 10-.4 9.9C-1 10.4-1.6 6.2-.8 2.3-3.1 8.6-8 10-9.3 7.4c-1.3-2.7 2.3-6 6.2-7C-10.5 2-14-.4-12.8-3.2c1.5-3.1 6.5-2.5 10.2.3Z"/>
+      <circle r="2" fill="#899378"/>
+    </g>
+  </defs>
+  <rect width="160" height="96" fill="#a4b199"/>
+  <g opacity=".95">
+    <use href="#sprig" transform="translate(9 17) rotate(37) scale(.8)"/>
+    <use href="#sprig" transform="translate(68 46) rotate(125) scale(.87)"/>
+    <use href="#sprig" transform="translate(119 9) rotate(172) scale(.73)"/>
+    <use href="#sprig" transform="translate(19 73) rotate(-17) scale(.85)"/>
+    <use href="#sprig" transform="translate(120 71) rotate(-7) scale(.87)"/>
+    <use href="#bloom" transform="translate(69 16) rotate(-18) scale(.74)"/>
+    <use href="#bloom" transform="translate(31 48) rotate(14) scale(.60)"/>
+    <use href="#bloom" transform="translate(91 77) rotate(-22) scale(.72)"/>
+    <use href="#bloom" transform="translate(148 37) scale(.72)"/>
+  </g>
+  <g fill="#e1e2c9"><ellipse cx="9" cy="45" rx="1.5" ry="1.2"/><ellipse cx="91" cy="23" rx="1.6" ry="1.3"/><ellipse cx="107" cy="53" rx="1.5" ry="1.5"/><ellipse cx="57" cy="82" rx="1.7" ry="1.1"/></g>
+</svg>

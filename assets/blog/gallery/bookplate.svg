@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="232" height="232" viewBox="0 0 232 232">
+  <defs>
+    <!-- Paired lobes and inward sweeps join a straight run at each nine-slice boundary. -->
+    <path id="label" d="M14 86
+        C14 76 15 72 21 65
+        C27 58 27 51 23 44
+        C19 36 19 29 25 24
+        C31 18 38 19 45 23
+        C53 27 59 26 66 21
+        C73 15 77 14 86 14
+        L146 14
+        C156 14 160 15 167 21
+        C174 27 181 27 188 23
+        C196 19 203 19 208 25
+        C214 31 213 38 209 45
+        C205 53 206 59 211 66
+        C217 73 218 77 218 86
+        L218 146
+        C218 156 217 160 211 167
+        C205 174 205 181 209 188
+        C213 196 213 203 207 208
+        C201 214 194 213 187 209
+        C179 205 173 206 166 211
+        C159 217 155 218 146 218
+        L86 218
+        C76 218 72 217 65 211
+        C58 205 51 205 44 209
+        C36 213 29 213 24 207
+        C18 201 19 194 23 187
+        C27 179 26 173 21 166
+        C15 159 14 155 14 146Z"/>
+    <pattern id="leaf" patternUnits="userSpaceOnUse" width="30" height="25">
+      <rect width="30" height="25" fill="#a5b298"/>
+      <g fill="#eae8d0">
+        <path d="M2 14q2-6 7-7-1 5-7 7Zm7-5q0-5 4-7 2 5-4 7Zm1 1q5-4 9-2-2 4-9 2Z"/>
+        <path d="M20 24q0-5 5-8 1 4-5 8Zm3-7q1-4 5-5 0 4-5 5Z"/>
+      </g>
+    </pattern>
+  </defs>
+  <use href="#label" fill="#f8f3e5" stroke="#92a183" stroke-width="20"/>
+  <use href="#label" fill="none" stroke="url(#leaf)" stroke-width="18"/>
+  <use href="#label" fill="#f8f3e5" stroke="#f8f3e5" stroke-width="4"/>
+  <use href="#label" fill="none" stroke="#9ba587" stroke-width="1.25"/>
+</svg>

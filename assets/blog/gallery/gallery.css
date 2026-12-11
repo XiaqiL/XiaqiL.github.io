@@ -1,0 +1,123 @@
+/* Only the gallery links this stylesheet. Its artwork and type come from the homepage. */
+@font-face {
+  font-family: VT323;
+  src: url("vt323.woff") format("woff");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+.gallery {
+  --paper: #f5ecd5;
+  --ink: #39432f;
+  --pixel: VT323, "Courier New", monospace;
+  color: var(--ink);
+  background: var(--paper);
+  position: relative;
+  isolation: isolate;
+  min-height: 100svh;
+}
+.gallery::before {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  z-index: -1;
+  top: 29px;
+  right: max(0px, calc((100% - 1260px) / 2));
+  width: min(45%, 515px);
+  height: clamp(184px, 26vw, 329px);
+  background: url("mushroom-plate.webp") right top / contain no-repeat;
+  filter: sepia(.24) saturate(.72);
+  opacity: .31;
+}
+.gallery .masthead { min-height: 62px; position: relative; border: 0; }
+.gallery .masthead nav { font: 20px/1 var(--pixel); }
+.gallery .masthead nav a[aria-current] { color: #934b31; text-decoration: none; }
+.gallery .gallery-title { border: 0; margin: clamp(27px, 3.4vw, 49px) 0 17px; }
+.gallery .gallery-title h1 {
+  margin: 0;
+  color: #3e4c36;
+  font: normal clamp(46px, 5.2vw, 68px)/.98 var(--pixel);
+  letter-spacing: .012em;
+}
+.gallery-trail { width: 100%; height: 32px; display: block; overflow: hidden; pointer-events: none; }
+.masthead > .gallery-trail { position: absolute; left: 0; bottom: -16px; }
+.bookplate + .gallery-trail { margin-block: clamp(10px, 2vw, 26px); }
+.bookplate {
+  --shoulder: clamp(32px, 5vw, 62px);
+  width: min(100%, 850px);
+  margin-inline: auto;
+  position: relative;
+  isolation: isolate;
+}
+/* Draw the label behind the note, so the curved rim also follows the outer silhouette. */
+.bookplate::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  border: var(--shoulder) solid transparent;
+  border-image: url("bookplate.svg") 87 fill / var(--shoulder) round;
+}
+.bookplate-paper {
+  padding: clamp(24px, 2.8vw, 36px) clamp(24px, 4vw, 54px);
+  color: #474738;
+  font: 16px/1.53 Georgia, "Times New Roman", serif;
+}
+.bookplate-paper p { margin: 0; }
+.bookplate-paper p + p { margin-top: .75em; }
+.bookplate-paper em { color: #566345; }
+.bookplate-paper a { color: #765338; overflow-wrap: anywhere; }
+.bookplate-paper .note-english { max-width: 82ch; margin-inline: auto; }
+.gallery .card-link { align-items: center; }
+.gallery .card-plate {
+  position: relative;
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  width: 100%;
+  border: 1px solid #bcae91;
+  padding: 6px;
+  background: #f9f3e5;
+}
+.gallery .card-cover { display: block; width: 100%; height: 100%; object-fit: contain; }
+.gallery .card-cover[hidden], .gallery .cover-fallback[hidden] { display: none; }
+.cover-fallback {
+  display: grid;
+  align-content: center;
+  height: 100%;
+  margin: 0;
+  color: #f5ebd6;
+  background: #596349;
+  padding: 14%;
+  font: italic clamp(26px, 3vw, 44px)/1.08 var(--display);
+}
+.gallery .card-copy h2 {
+  margin: 11px 0 9px;
+  font: normal clamp(34px, 3.65vw, 52px)/.99 var(--pixel);
+  letter-spacing: -.012em;
+  color: #3d4735;
+}
+.gallery .read-link { font: 22px/1 var(--pixel); padding-bottom: 3px; }
+.gallery .read-link span { font: 15px/1 Georgia, serif; }
+.gallery .excerpt { margin: 6px 0 20px; }
+@media (min-width: 700px) {
+  .gallery .essay-card:only-child .card-link { grid-template: auto / minmax(190px, 26%) minmax(0, 1fr); gap: clamp(32px, 5vw, 77px); }
+  .gallery .essay-card:only-child .card-copy { padding: 12px 0; max-width: 650px; }
+}
+@media (max-width: 699px) {
+  .gallery::before { top: 54px; width: min(62%, 300px); height: 180px; opacity: .27; }
+  .gallery .masthead { min-height: 60px; }
+  .gallery .card-link { grid-template: auto / minmax(115px, 34%) minmax(0, 1fr); gap: 18px; }
+  .gallery .card-copy { padding: 0; }
+  .gallery .card-copy h2 { font-size: clamp(28px, 5.4vw, 36px); }
+  .gallery .excerpt { margin: 2px 0 13px; font-size: 15px; }
+  .gallery .metadata { gap: 6px; font-size: 12px; }
+  .gallery .metadata span+span::before { width: 8px; margin-right: 5px; }
+  .bookplate-paper { font-size: 15.5px; line-height: 1.58; }
+}
+@media (max-width: 450px) {
+  .gallery .card-link { grid-template: auto auto / 1fr; gap: 20px; }
+  .gallery .card-plate { max-width: 265px; }
+  .gallery .card-copy h2 { font-size: 32px; }
+}

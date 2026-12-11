@@ -51,6 +51,7 @@
 }
 /* Draw the label behind the note, so the curved rim also follows the outer silhouette. */
 .bookplate::before {
+  opacity: 0.62;
   content: "";
   position: absolute;
   inset: 0;

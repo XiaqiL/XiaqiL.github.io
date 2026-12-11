@@ -150,3 +150,13 @@
   });
   schedule();
 })();
+
+// An article built with the shared reader also gets one pageview if its head omits the standard tag.
+if (!document.querySelector('script[data-goatcounter]')) {
+  const script = document.createElement('script');
+  script.async = true;
+  script.src = 'https://gc.zgo.at/count.js';
+  script.dataset.goatcounter = 'https://xiaqi.goatcounter.com/count';
+  script.dataset.goatcounterSettings = '{"no_events":true}';
+  document.head.appendChild(script);
+}

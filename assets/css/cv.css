@@ -8,6 +8,24 @@ body {
   --ink: #394631;
   --pixel: VT323, "Courier New", monospace;
   min-height: 100svh;
+  position: relative;
+  isolation: isolate;
+}
+body::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+  top: 29px;
+  right: max(0px, calc((100% - 1260px) / 2));
+  width: min(45%, 515px);
+  height: clamp(184px, 26vw, 329px);
+  background: url("../blog/gallery/mushroom-plate.webp") right top / contain no-repeat;
+  filter: sepia(.24) saturate(.72);
+  opacity: .31;
+}
+@media (max-width: 699px) {
+  body::before { top: 54px; width: min(62%, 300px); height: 180px; opacity: .27; }
 }
 .masthead { position: relative; min-height: 62px; border: 0; }
 .top-actions, .languages { display: flex; align-items: center; }

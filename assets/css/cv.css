@@ -1,0 +1,88 @@
+@font-face {
+  font-family: VT323;
+  src: url("../blog/gallery/vt323.woff") format("woff");
+  font-display: swap;
+}
+body {
+  --paper: #f5ecd5;
+  --ink: #394631;
+  --pixel: VT323, "Courier New", monospace;
+  min-height: 100svh;
+}
+.masthead { position: relative; min-height: 62px; border: 0; }
+.top-actions, .languages { display: flex; align-items: center; }
+.top-actions { gap: clamp(14px, 2vw, 25px); }
+.masthead nav { font: 20px/1 var(--pixel); }
+.masthead nav a[aria-current] { text-decoration: none; }
+.languages { gap: 5px; border-left: 1px solid #bdaf92; padding-left: 13px; }
+.languages[hidden] { display: none; }
+.languages button {
+  padding: 5px 3px; border: 0; background: none; color: var(--secondary);
+  font: 17px/1 var(--pixel); cursor: pointer;
+}
+.languages [aria-pressed="true"] { text-decoration: underline; text-underline-offset: 4px; color: var(--accent); }
+.hoof-trail { position: absolute; bottom: -16px; width: 100%; height: 32px; pointer-events: none; }
+h1 { margin: clamp(34px, 5vw, 70px) 0 0; font: 400 clamp(43px, 5.2vw, 70px)/1 var(--pixel); }
+.chronology { margin: clamp(23px, 3.3vw, 46px) 0 4rem; }
+.timeline-scroll {
+  overflow-x: auto; overscroll-behavior-x: contain;
+  scrollbar-color: #b6a48a transparent; scrollbar-width: thin;
+}
+.plot { position: relative; }
+.plot h2 {
+  margin: 0; color: #745c45;
+  font: italic 18px/1.3 Georgia, serif;
+}
+.plot ol { margin: 0; padding: 0; list-style: none; }
+.plot li { margin-block: 18px; }
+.plot button {
+  display: block; padding: 3px 4px; border: 0; border-radius: 2px;
+  background: transparent; color: var(--ink); text-align: left;
+}
+.plot button:enabled { cursor: pointer; }
+button:focus-visible, .timeline-scroll:focus-visible { outline: 2px solid #8e6549; outline-offset: -2px; }
+.plot .name { display: block; font: 400 clamp(23px, 2.15vw, 30px)/1.08 var(--pixel); }
+.plot .dates { display: block; margin-top: 5px; font: italic 14px/1.3 Georgia, serif; color: #715c47; }
+.plot .detail { display: block; margin: 4px; font: 15px/1.4 Georgia, serif; }
+.math-note { text-align: right; color: #725d49; margin: 15px 3px 0; font: 12px/1.6 Georgia, serif; }
+.formula { display: block; font-size: 13px; }
+.formula sup { font-size: .73em; line-height: 0; }
+.scale-note { font-style: italic; }
+.landscape { display: none; }
+.ready .plot { min-width: max(810px, var(--labels-width, 0px)); height: 372px; }
+.ready .landscape { display: block; position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.ridge { fill: none; stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round; }
+.leader { fill: none; stroke: #a59071; stroke-width: .85; pointer-events: none; }
+.dot { fill: #687553; stroke: var(--paper); stroke-width: 1.6; }
+.experience-dot { fill: #a2664e; }
+.node-target { cursor: pointer; }
+.node-target[data-open] .dot { stroke: #5c4937; }
+.years { fill: #786750; font: italic 13px Georgia, serif; }
+.ready .plot h2 { position: absolute; left: 3px; }
+.ready .education h2 { top: 3px; }
+.ready .experience h2 { top: 257px; }
+.ready .plot li { position: absolute; margin: 0; width: max-content; }
+.ready .education li { bottom: 258px; }
+.ready .experience li { top: 294px; }
+.ready .plot button:hover .name, .plot button[data-open] .name { color: #925739; }
+.sr-only, .ready .detail {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip-path: inset(50%); white-space: nowrap;
+}
+.annotation {
+  position: fixed; z-index: 4; width: max-content; max-width: min(250px, calc(100vw - 20px));
+  padding: 8px 13px; border: 1px solid #b09a77; border-radius: 5px 7px 4px 6px;
+  background: #fbf5e6; color: #594733; font: italic 15px/1.4 Georgia, serif;
+  visibility: hidden; opacity: 0; transform: translateY(3px);
+  transition: opacity .12s, transform .12s, visibility 0s .12s;
+}
+.annotation[data-open] { visibility: visible; opacity: 1; transform: translateY(0); transition-delay: 0s; }
+@media (max-width: 660px) {
+  .masthead { flex-wrap: wrap; gap: 2px 12px; padding-block: 10px; }
+  .masthead .signature { font-size: 17px; gap: 6px; }
+  .masthead nav { gap: 12px; font-size: 18px; }
+  .top-actions { margin-left: auto; gap: 9px; }
+  .languages { padding-left: 5px; gap: 1px; }
+  .math-note { text-align: left; }
+}
+@media (prefers-reduced-motion: reduce) { .annotation { transition: none; transform: none; } }

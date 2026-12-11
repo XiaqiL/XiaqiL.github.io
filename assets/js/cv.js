@@ -12,7 +12,8 @@
   const start = monthStart(scale.start);
   const split = monthStart(scale.breakpoint);
   const entries = Array.from(plot.querySelectorAll('li'), item => ({
-    item, button: item.querySelector('button'), detail: item.querySelector('.detail'),
+    item, label: item.querySelector('.entry-label'),
+    button: item.querySelector('button'), detail: item.querySelector('.detail'),
     start: monthStart(item.querySelector('time').dateTime),
     upper: Boolean(item.closest('.education'))
   }));
@@ -35,7 +36,6 @@
   function close() {
     clearTimeout(dismissTimer);
     if (!active) return;
-    active.button.removeAttribute('data-open');
     active.button.setAttribute('aria-expanded', 'false');
     active.node.removeAttribute('data-open');
     active = null;
@@ -44,7 +44,7 @@
   }
   function placeTip() {
     if (!active) return;
-    const label = active.button.getBoundingClientRect();
+    const label = active.label.getBoundingClientRect();
     const region = scroller.getBoundingClientRect();
     const target = active.node.getBoundingClientRect();
     if ((label.right < region.left && target.right < region.left) ||
@@ -61,7 +61,6 @@
     clearTimeout(dismissTimer);
     if (active !== entry) close();
     active = entry;
-    entry.button.setAttribute('data-open', '');
     entry.button.setAttribute('aria-expanded', 'true');
     entry.node.setAttribute('data-open', '');
     tip.textContent = entry.detail.textContent;
@@ -73,12 +72,12 @@
     clearTimeout(dismissTimer);
     if (!pinned) dismissTimer = setTimeout(close, 150);
   }
-  function bindTarget(target, entry) {
-    target.addEventListener('pointerenter', event => {
+  function bindTarget(hoverTarget, entry, clickTarget = hoverTarget) {
+    hoverTarget.addEventListener('pointerenter', event => {
       if (event.pointerType !== 'touch') reveal(entry);
     });
-    target.addEventListener('pointerleave', later);
-    target.addEventListener('click', () => {
+    hoverTarget.addEventListener('pointerleave', later);
+    clickTarget.addEventListener('click', () => {
       if (active === entry && pinned) { close(); return; }
       reveal(entry);
       pinned = true;
@@ -93,16 +92,18 @@
     Object.assign(entry, { leader, node });
     entry.button.disabled = false;
     entry.button.setAttribute('aria-expanded', 'false');
-    bindTarget(entry.button, entry);
+    bindTarget(entry.label, entry, entry.button);
     bindTarget(node, entry);
-    entry.button.addEventListener('focus', () => reveal(entry));
-    entry.button.addEventListener('blur', () => { if (entry === active) close(); });
+    entry.label.addEventListener('focusin', () => reveal(entry));
+    entry.label.addEventListener('focusout', event => {
+      if (entry === active && !entry.label.contains(event.relatedTarget)) close();
+    });
   }
   tip.addEventListener('pointerenter', () => clearTimeout(dismissTimer));
   tip.addEventListener('pointerleave', later);
   document.addEventListener('keydown', event => { if (event.key === 'Escape') close(); });
   document.addEventListener('pointerdown', event => {
-    if (!event.target.closest('.plot button, .node-target, .annotation')) close();
+    if (!event.target.closest('.entry-label, .node-target, .annotation')) close();
   });
   document.addEventListener('scroll', placeTip, { capture: true, passive: true });
 
@@ -129,7 +130,7 @@
   const lanes = [true, false].map(upper => entries.filter(e => e.upper === upper).sort((a,b) => a.start-b.start));
   function draw() {
     const inset = 19, gap = 22;
-    entries.forEach(e => { e.width = Math.ceil(e.button.getBoundingClientRect().width); });
+    entries.forEach(e => { e.width = Math.ceil(e.label.getBoundingClientRect().width); });
     const laneWidths = lanes.map(lane => lane.reduce((sum,e) => sum + e.width, 0) + (lane.length - 1) * gap);
     plot.style.setProperty('--labels-width', (2 * inset + Math.max(...laneWidths)) + 'px');
     const width = plot.clientWidth, span = width - 2 * inset;

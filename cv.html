@@ -8,9 +8,9 @@
   <title>Curriculum Vitae · Xiaqi Liang</title>
   <link rel="icon" href="assets/blog/mushroom.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/css/blog.css">
-  <link rel="stylesheet" href="assets/css/cv.css?v=mushrooms-1">
+  <link rel="stylesheet" href="assets/css/cv.css?v=org-links-1">
   <script defer src="assets/blog/gallery/footprints.js"></script>
-  <script defer src="assets/js/cv.js?v=98479ce"></script>
+  <script defer src="assets/js/cv.js?v=org-links-1"></script>
 </head>
 <body>
 <a class="skip" href="#main" data-fr="Aller au contenu">Skip to content</a>
@@ -45,17 +45,21 @@
           <h2 id="education" data-fr="Formation">Education</h2>
           <ol>
             <li>
-              <button type="button" aria-describedby="imperial-degree" disabled>
-                <span class="name">Imperial College London</span>
-                <span class="dates"><time datetime="2022-10">Oct. 2022</time> – <time datetime="2026-08">Aug. 2026</time></span>
-              </button>
+              <div class="entry-label">
+                <a class="name" id="imperial-name" href="https://www.imperial.ac.uk/" target="_blank" rel="noopener" aria-describedby="imperial-degree">Imperial College London</a>
+                <button class="dates" type="button" aria-labelledby="imperial-name imperial-dates" aria-describedby="imperial-degree" disabled>
+                  <span id="imperial-dates"><time datetime="2022-10">Oct. 2022</time> – <time datetime="2026-08">Aug. 2026</time></span>
+                </button>
+              </div>
               <span class="detail" id="imperial-degree" lang="en">MSci Mathematics</span>
             </li>
             <li>
-              <button type="button" aria-describedby="polytechnique-degree" disabled>
-                <span class="name">École Polytechnique (IPP)</span>
-                <span class="dates"><time datetime="2026-09">Sept. 2026</time> – <span data-fr="aujourd’hui">Present</span></span>
-              </button>
+              <div class="entry-label">
+                <a class="name" id="polytechnique-name" href="https://www.ip-paris.fr/" target="_blank" rel="noopener" aria-describedby="polytechnique-degree">École Polytechnique (IPP)</a>
+                <button class="dates" type="button" aria-labelledby="polytechnique-name polytechnique-dates" aria-describedby="polytechnique-degree" disabled>
+                  <span id="polytechnique-dates"><time datetime="2026-09">Sept. 2026</time> – <span data-fr="aujourd’hui">Present</span></span>
+                </button>
+              </div>
               <span class="detail" id="polytechnique-degree" lang="en">M1 Applied Mathematics and Statistics</span>
             </li>
           </ol>
@@ -64,24 +68,30 @@
           <h2 id="experience" data-fr="Expérience">Experience</h2>
           <ol>
             <li>
-              <button type="button" aria-describedby="morgan-role" disabled>
-                <span class="name">Morgan Stanley</span>
-                <span class="dates"><time datetime="2025-01">Jan. 2025</time> – <time datetime="2025-05">May 2025</time></span>
-              </button>
+              <div class="entry-label">
+                <a class="name" id="morgan-name" href="https://www.morganstanley.com/" target="_blank" rel="noopener" aria-describedby="morgan-role">Morgan Stanley</a>
+                <button class="dates" type="button" aria-labelledby="morgan-name morgan-dates" aria-describedby="morgan-role" disabled>
+                  <span id="morgan-dates"><time datetime="2025-01">Jan. 2025</time> – <time datetime="2025-05">May 2025</time></span>
+                </button>
+              </div>
               <span class="detail" id="morgan-role" lang="en">Quant Finance Mentorship Programme</span>
             </li>
             <li>
-              <button type="button" aria-describedby="alibaba-role" disabled>
-                <span class="name">Alibaba Group</span>
-                <span class="dates"><time datetime="2025-05">May 2025</time> – <time datetime="2025-09">Sept. 2025</time></span>
-              </button>
+              <div class="entry-label">
+                <a class="name" id="alibaba-name" href="https://www.alibabagroup.com/en-US/" target="_blank" rel="noopener" aria-describedby="alibaba-role">Alibaba Group</a>
+                <button class="dates" type="button" aria-labelledby="alibaba-name alibaba-dates" aria-describedby="alibaba-role" disabled>
+                  <span id="alibaba-dates"><time datetime="2025-05">May 2025</time> – <time datetime="2025-09">Sept. 2025</time></span>
+                </button>
+              </div>
               <span class="detail" id="alibaba-role" lang="en">Machine Learning Intern</span>
             </li>
             <li>
-              <button type="button" aria-describedby="hec-role" disabled>
-                <span class="name">HEC Paris</span>
-                <span class="dates"><time datetime="2025-09">Sept. 2025</time> – <span data-fr="aujourd’hui">Present</span></span>
-              </button>
+              <div class="entry-label">
+                <a class="name" id="hec-name" href="https://www.hec.edu/fr" target="_blank" rel="noopener" aria-describedby="hec-role">HEC Paris</a>
+                <button class="dates" type="button" aria-labelledby="hec-name hec-dates" aria-describedby="hec-role" disabled>
+                  <span id="hec-dates"><time datetime="2025-09">Sept. 2025</time> – <span data-fr="aujourd’hui">Present</span></span>
+                </button>
+              </div>
               <span class="detail" id="hec-role" lang="en">Research Assistant</span>
             </li>
           </ol>

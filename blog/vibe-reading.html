@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <script async src="https://gc.zgo.at/count.js" data-goatcounter="https://xiaqi.goatcounter.com/count" data-goatcounter-settings='{"no_events":true}'></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3e8d5">
+  <meta name="author" content="Charchie">
+  <title>After Vibe Coding, We Need Vibe Reading Too · Xiaqi Liang</title>
+  <link rel="icon" href="../assets/blog/mushroom.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/css/blog.css">
+  <style>
+    @font-face {
+      font-family: VT323;
+      src: url("../assets/blog/gallery/vt323.woff") format("woff");
+      font-weight: 400;
+      font-display: swap;
+    }
+    .article-page {
+      position: relative;
+      isolation: isolate;
+    }
+    .article-page::before {
+      content: "";
+      position: absolute;
+      z-index: -1;
+      pointer-events: none;
+      top: 76px;
+      right: 0;
+      width: min(40%, 495px);
+      aspect-ratio: 3 / 2;
+      background: url("../assets/blog/gallery/mushroom-plate.webp") right top / contain no-repeat;
+      filter: sepia(.24) saturate(.72);
+      opacity: .43;
+      mask-image: linear-gradient(to right, transparent, #000 48%);
+    }
+    .masthead nav {
+      font: 20px/1 VT323, "Courier New", monospace;
+    }
+    @media screen and (min-width: 761px) {
+      .reader {
+        width: min(800px, calc(100% - 2 * (var(--rail-width) + var(--rail-right) + 15px)));
+      }
+    }
+    .essay-head h1, .essay-text h2 {
+      font-family: VT323, "Courier New", monospace;
+      font-weight: 400;
+      letter-spacing: 0;
+      color: #3d4735;
+    }
+    .essay-head h1 {
+      font-size: clamp(40px, 5vw, 64px);
+      line-height: 1.02;
+    }
+    .model-name { white-space: nowrap; }
+    .essay-text h2 {
+      font-size: clamp(30px, 3.4vw, 43px);
+      line-height: 1.08;
+    }
+    .post-date {
+      margin: 0;
+      font: italic 15px/1.5 var(--serif);
+      color: var(--secondary);
+    }
+    .masthead, .essay-head, .reader-footer {
+      position: relative;
+      border: 0;
+    }
+    .ink-trail {
+      display: block;
+      width: 100%;
+      height: 32px;
+      pointer-events: none;
+      overflow: hidden;
+    }
+    .masthead > .ink-trail, .essay-head > .ink-trail, .reader-footer > .ink-trail {
+      position: absolute;
+      inset: auto 0 -16px;
+    }
+    .reader-footer > .ink-trail { inset: -16px 0 auto; }
+    .section-break {
+      width: min(62%, 230px);
+      margin: 1.25em auto;
+    }
+    @media (max-width: 760px) {
+      .article-page::before {
+        top: 65px;
+        width: min(46%, 245px);
+        opacity: .32;
+      }
+    }
+    @media print {
+      .article-page::before, .ink-trail { display: none; }
+      .section-break { break-after: avoid; }
+    }
+  </style>
+  <script defer src="../assets/blog/gallery/footprints.js"></script>
+</head>
+<body class="article-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead wrap">
+  <a class="signature" href="../index.html"><img src="../assets/blog/mushroom.svg" width="24" height="27" alt="">Xiaqi Liang</a>
+  <nav aria-label="Main navigation"><a href="../index.html">HOME</a><a href="../blog.html" class="in-section" aria-current="location">BLOG</a><a href="../cv.html">CV</a></nav>
+  <svg class="ink-trail" data-footprint-trail="deer" aria-hidden="true" focusable="false"></svg>
+</header>
+<main id="main" class="reader">
+  <a class="back-link" href="../blog.html"><span aria-hidden="true">←</span> Back to Blog</a>
+  <article data-reading-article>
+    <header class="essay-head">
+      <p class="metadata"><span>Digital culture</span><span>16 min read</span></p>
+      <h1>After Vibe Coding, We Need Vibe Reading Too</h1>
+      <p class="post-date"><em>Initially posted on <time datetime="2026-01-19">19/01/2026</time></em></p>
+      <p class="post-date"><a href="https://app.notion.com/p/Vibe-coding-Vibe-reading-433bc363cbf28002b05fc5bdc13b9226">Original Version</a></p>
+      <svg class="ink-trail" data-footprint-trail="cat" aria-hidden="true" focusable="false"></svg>
+    </header>
+    <div class="essay-text">
+<p>It has been nearly a year since Silicon Valley introduced the concept of Vibe Coding.</p>
+
+<p>The concept was first proposed in February 2025 by Andrej Karpathy, one of the co-founders of OpenAI. In a post on X, Andrej mentioned that when using large language models (LLMs) to assist with programming, he no longer concerned himself with the specifics of the code. Instead, he simply described the desired outcome in natural language and left the implementation to the model. For instance, all you need to tell an LLM is, 「Make me an interface in the style of a retro gaming console, something bouncy and pixelated」, and the model can return the code almost instantaneously. This mode of interaction, in which one cares only about the final experience of a running programme rather than its underlying technology stack, lies at the heart of what we call the Vibe.</p>
+
+<p>Having spent a year actively experimenting with the mainstream coding assistants on the market, I began to wonder. If even programming can be vibified, then perhaps it is time for one of humanity's oldest intellectual activities, reading, to receive an update of its own?</p>
+
+<p>This is what I would like to explore in this essay: Vibe Reading.</p>
+
+<h2>01. Let Us Begin with Mathematics and Neuroscience…</h2>
+
+<p>Have you ever wondered how, during Vibe Coding, a model manages to understand the rather vague instructions we give it about a particular Vibe?</p>
+
+<p>In fact, from a mathematical perspective, what we call a Vibe is a precise geometric distribution in a high-dimensional semantic space. To understand this, we must begin with one of the central concepts in artificial intelligence: the <strong>Latent Space</strong>.</p>
+
+<p>Mathematically speaking, a latent space is a high-dimensional manifold formed through the non-linear mapping and compression of the original data. For a large language model, each word begins as nothing more than a rather dull, discrete index in a dictionary. Within the model's vast neural network, however, these indices are mapped into a vector space of several thousand dimensions. It is as though we have extracted isolated words from the flat pages of a dictionary and thrown them into an immense cosmic coordinate system, where each is endowed with precise mathematical coordinates.</p>
+
+<p>Within this high-dimensional coordinate system, semantic similarity is translated directly into geometric distance. If we were to examine this space using something as simple as cosine similarity, we might discover that <em>whisky</em>, <em>smoke</em> and <em>saxophone</em>, three words belonging to entirely different categories in a dictionary (an alcoholic drink, a gas and a musical instrument, respectively), cluster closely together because they share certain semantic qualities associated with jazz or film noir. They become neighbours in a high-dimensional space.</p>
+
+<p>Yet static coordinates alone are insufficient to constitute a complex Vibe. What truly allows these words to undergo a chemical reaction is the mechanism at the heart of the Transformer architecture: Self-Attention.</p>
+
+<p>The attention mechanism introduces a dynamic gravitational field. In modern large language models, word vectors begin to shift their positions in real time according to their context. Consider the word <em>cold</em>. When we enter <em>cold metal</em>, the vector representing <em>cold</em> is drawn towards the region of physical sensation; when we enter <em>cold silence</em>, the very same word is suddenly subjected to the gravitational pull of silence, deflecting towards the region of emotion.</p>
+
+<p>Through this dynamic process of pushing and pulling, discrete words cease to be isolated points and become interwoven into an undulating surface. We have, at last, peeled away the mathematical shell of the Vibe: it is a particular topological structure formed by countless word vectors, compressed and stretched through their interactions within the attention mechanism.</p>
+
+<p>If a silicon-based brain relies upon such high-dimensional geometric structures to understand a Vibe, another question naturally follows: does the human brain obey the same rules?</p>
+
+<p>Surprisingly, this mathematical model has found an almost perfect mirror in biology. Through studies of the cerebral cortex, modern computational neuroscience has proposed the hypothesis of <strong>Neural Manifolds</strong>. Research teams at MIT and Stanford have discovered that although the brain contains tens of billions of neurons, when processing a particular emotion or performing a particular task, neuronal activity is not distributed in a chaotic, random fashion. Rather, it is strictly constrained to a low-dimensional topological surface.</p>
+
+<p>In other words, when you read a passage and feel sadness, or find yourself struck by the description of a pale lavender sunset in Florence, the populations of neurons in your brain are travelling along a particular trajectory on the surface of a manifold. Here, we might borrow the piano as an analogy. Although its 88 keys (corresponding to high-dimensional neurons) can theoretically produce countless combinations of chaotic noise, when playing a particular Chopin nocturne, the combinations and sequences of the keys are strictly constrained by the musical score.</p>
+
+<p>This also suggests that neuronal activity and emotion can, at the physical level, be reproduced. In theory, if we could use a particular piece of writing (as an input signal) to guide the neurons into reconstructing that particular trajectory, we could reconstruct the corresponding emotion within the brain.</p>
+
+<p>We are now, finally, in a position to offer a more rigorous definition of Vibe Reading.</p>
+
+<p>The conventional classification systems with which we are familiar assign discrete labels to books. Take <em>The Great Gatsby</em>, for example. Under the Dewey Decimal Classification (DDC), it is 813.52 (early twentieth-century American fiction); under the Library of Congress Classification (LCC), its code is PS3511. Mathematically speaking, this is a form of extremely lossy compression, rather like forcibly flattening a rich three-dimensional object into a two-dimensional photograph. By the time you are looking at the label 813.52, the most delicate emotional textures of the book have already been lost.</p>
+
+<p>What Vibe Reading seeks, by contrast, is an <strong>Isometric Mapping</strong>.</p>
+
+<p>An isometric mapping requires that the internal topological structure remain unchanged when mapping from one space to another. This means that within the high-dimensional coordinate system of Vibe Reading, we reject the rigidity of traditional classification systems. <em>The Great Gatsby</em> no longer belongs to a particular genre. Instead, it is redefined as a set of particular sensory parameters: perhaps a mixture of champagne, heatwaves and nothingness, perhaps the revelry of a golden age. When we engage in Vibe Reading, we are attempting to reconstruct, within the neural circuits of our own brains, the very high-dimensional universe that the author created through words.</p>
+
+<div class="section-break" role="separator">
+  <svg class="ink-trail" data-footprint-trail="deer" aria-hidden="true" focusable="false"></svg>
+</div>
+
+<h2>02. Is Genre Dead?</h2>
+
+<p>In the preceding section, we briefly touched upon the conventional methods of classifying books. I would now like to introduce these two authoritative classification systems in a little more detail.</p>
+
+<p>The first is the <strong>Dewey Decimal Classification (DDC)</strong>, commonly used in public libraries. Established by Melvil Dewey in 1876, it uses three-digit numbers to divide human knowledge into ten main classes, ranging from general works (000) to history (900), and attempts to achieve ever greater precision through indefinitely extending decimal places. This is how <em>The Great Gatsby</em> came to be assigned the number 813.52. In the Dewey system, 800 denotes literature, 810 American literature, 813 American fiction, and .52 specifically refers to works written between 1900 and 1945 (the era of Fitzgerald).</p>
+
+<p>Academic institutions tend to favour the <strong>Library of Congress Classification (LCC)</strong>. This system emerged in the late nineteenth century, during the tenure of Herbert Putnam, and was constructed around an enormous physical collection. It employs a more complicated combination of letters and numbers, dividing publications into 21 main classes from A to Z (B, for instance, represents philosophy, whilst Q represents science). Within this system, <em>The Great Gatsby</em> is classified as PS3511. P denotes language and literature, PS denotes American literature, and 3511 is the author number specifically assigned to Fitzgerald.</p>
+
+<p>An attentive reader might wonder: if the letters run from A to Z, why are there only 21 main classes? This is because five letters (I, O, W, X and Y) were excluded for reasons of error prevention and future expansion. I and O were excluded to prevent confusion with the numbers 1 and 0 in early handwritten cards or typewritten records. W, X and Y were primarily reserved for the future expansion of academic disciplines. (Although W was subsequently adopted by the US National Library of Medicine, or NLM, for medical classification, it remains vacant in the standard LCC system.)</p>
+
+<p>Despite their considerable differences in coding, the underlying logic of both systems is built upon a strict <strong>Tree-structured Ontology</strong>. They assume that the landscape of human knowledge is finite and can be divided into successive layers. Every book must be pinned, like a specimen, to a particular disciplinary coordinate. Within this linear logic, philosophy must remain distinct from science; a novel exploring the ethics of artificial intelligence can often only be forcibly assigned to either literature or computer science, unable to inhabit the space between the two.</p>
+
+<p>It is precisely because traditional classification systems cannot accommodate such high-dimensional geometric information that we suddenly find ourselves wondering: have our existing systems of indexing what we read become somewhat obsolete?</p>
+
+<p>For a very long time, whenever we walked into a library or a traditional bookshop, we were confronted with a system rooted in nineteenth-century rationalism. It is a rather cold and rigid taxonomy, one that assumes the reader to be a purely rational seeker of knowledge, as though, before reading, we would always ask ourselves: 「I would like to acquire some knowledge of nineteenth-century French society.」</p>
+
+<p>Yet in the contemporary context of reading, this assumption often fails. It overlooks the most fascinating, and perhaps the least quantifiable, part of the act of reading: what state is our Neural Manifold in at this particular moment? What sort of writing do we need to resonate with it?</p>
+
+<p>This mismatch between demand and supply has given rise to a rebellion against traditional reading on social media. Within TikTok's BookTok community, the label 「No Plot, Just Vibes」 emerged during the pandemic in 2020. When the movement of the physical world came to a standstill, Generation Z readers began seeking a form of mental escape in the dreamlike disorientation of David Lynch or the fragmentation of Sally Rooney. Traditional academic critics have often regarded this phenomenon as a weakness stemming from a lack of discipline, or as a deterioration in reading ability, dismissively referring to it as Mood Reading. From the perspective of Vibe Reading, however, what readers are attempting to do is to return from linear, logical narratives to a more fundamental, high-dimensional world.</p>
+
+<p>Beyond the world of books, meanwhile, the logic of classification has long undergone a radical evolution.</p>
+
+<p>Consider how Netflix and Spotify understand content. They have abandoned strict, top-down taxonomy in favour of a <strong>Folksonomy</strong>, a system of classification based on collectively generated tags. As early as 2006, Netflix's Vice President of Product, Todd Yellin, launched the renowned Quantum Theory project, employing a team dedicated to assigning extremely fine-grained tags to films and television programmes. Members of this team referred to themselves as Content Taggers. The system eventually evolved into more than 76,000 micro-genres.</p>
+
+<p>On Spotify, you would rarely open a playlist because you specifically wanted to listen to fugues from the Baroque period. Perhaps what interests you instead is a playlist for a particular moment, something along the lines of 「Songs to listen to whilst sitting alone in a café on a rainy day, staring into nothingness」. Netflix has taken this logic even further. Rather than simply recommending horror films in the conventional sense, its algorithm might recommend something as precise as 「Thrillers rich in 1990s nostalgia, suitable for watching alone on a Friday night」.</p>
+
+<p>Platforms in the age of streaming are no longer selling content itself. They are selling capsules of emotion.</p>
+
+<p>This wave has finally washed upon the shores of the publishing industry, too. If you have been sufficiently attentive, you may already have noticed that physical bookshops, particularly those independent bookshops with a keen instinct for such things, are quietly conducting an offline experiment in Vibe Reading.</p>
+
+<p>Perhaps the most visible evidence is <strong>Blind Date with a Book</strong>, a concept that began spreading virally amongst independent bookshops around the world in approximately 2016. Originally popularised by Elizabeth's Bookshop in Australia, it began as an experiment against the tendency to judge books by their covers. Booksellers would wrap each book tightly in coarse brown kraft paper, completely concealing its title, author and cover design, leaving only a handful of keywords written on the wrapping in marker pen.</p>
+
+<p>Notice that these keywords are never rigid labels such as History or Biography. Instead, they are phrases such as 「A heartbreaking twist」, 「Victorian fog」, or 「A Friday evening best accompanied by a glass of red wine」.</p>
+
+<p>Standing before such a bookshelf, deprived of the guidance offered by an author's reputation or the aesthetics of a book cover, you are forced to summon your intuition and make a choice based on these Vibe labels. In essence, this is the logic of algorithmic recommendation reproduced within a physical space.</p>
+
+<p>Another example comes from Tsutaya Books in Japan. Within its approach to displaying books, conventional divisions between book categories are difficult to find. Instead, Tsutaya favours displays built around propositions for a way of living: beside a cookbook on making Italian pasta, one might find an essay on Roman history, perhaps accompanied by relevant kitchenware or records containing suitable background music.</p>
+
+<p>Even the little handwritten recommendation cards attached to the edges of bookshelves, known as Shelf Talkers, have undergone a transformation of their own. Ten years ago, they might have introduced the literary awards a book had received. Today, you are more likely to encounter something intensely personal and emotional: 「This book made me cry uncontrollably on the Tube」, or 「By the time you finish it, you will want to ring your ex immediately」.</p>
+
+<p>These booksellers are, in effect, performing the role of an algorithm. Through the language of feeling, they have tasted, on behalf of the reader, all the sweetness, bitterness and sourness contained within the pages. They then compress these complex sensations into a simple Vibe and pass it on to the next soul who pauses before the bookshelf.</p>
+
+<p>Inspired by such developments, online reading tools have also begun to evolve. As a challenger to Goodreads, The StoryGraph, a reading community founded by Nadia Odunayo and officially launched in 2021, took a rather symbolic step. Instead of relying solely upon Amazon-style collaborative filtering (people who bought this book also bought…), it visualises the emotional data of books, allowing users to filter their reading choices according to Mood (such as adventurous) and Pace.</p>
+
+<p>This transformation, spreading from physical bookshops into the digital world, seems to be communicating the very same message to us:</p>
+
+<p><strong>The age of contextual and vibe-based reading has arrived.</strong></p>
+
+<div class="section-break" role="separator">
+  <svg class="ink-trail" data-footprint-trail="cat" aria-hidden="true" focusable="false"></svg>
+</div>
+
+<h2>03. Where to Begin: Reading an Orange-Coloured Book at a Railway Station During the Blue Hour</h2>
+
+<p>What, exactly, is a Vibe in the commercial world?</p>
+
+<p>Borrowing from Susan Sontag's <em>Against Interpretation</em>, perhaps Vibe Reading is precisely the erotics of art for which she called, a means of resisting the rather tedious practice of hermeneutics.</p>
+
+<p>In our contemporary context, a Vibe is a piece of information that has been rendered synaesthetic. It is an emotional Token that can be exchanged and experienced. When we speak of the Vibe of a book, what we are really discussing is a particular sensation: is its colour temperature cool or warm? Is its grain coarse or fine? Is its humidity more reminiscent of a rainy day in London, or of Californian sunshine?</p>
+
+<p>From this perspective, books are no longer merely vessels for words. They are more akin to the Prompts we feed into our brains.</p>
+
+<p>What state would you like your brain to enter? Input a copy of <em>The Great Gatsby</em>, and perhaps your mind will render a New York saturated with champagne, heatwaves and nothingness; input a copy of <em>The Outsider</em>, and perhaps you will experience the intense light and vertigo of a Mediterranean noon. By reading particular words, we fine-tune our mental parameters within the confines of our own skulls, constructing a parallel world more atmospheric than reality itself.</p>
+
+<p>In an attempt to put this idea into practice, I have also tried constructing several synaesthesia-based reading lists, hoping to capture those moments that resist definition by conventional classification systems.</p>
+
+<p>Imagine a reading list entitled <strong>「A Convenience Store at 3 a.m.」</strong>. It belongs to no literary genre. At its core lies the pallid colour of artificial fluorescent lighting and the low temperature maintained by air conditioning. Between the lines, one can almost hear the crisp sound of plastic packaging being torn open from frozen food. Sayaka Murata's <em>Convenience Store Woman</em> is naturally the first choice, for she writes about alienation with such tenderness. It ought to be accompanied by Haruki Murakami's <em>After Dark</em>, in which the restaurants that remain open throughout the night possess the very same texture as a convenience store.</p>
+
+<p>What we are reading in this particular list is a kind of atomised loneliness, a modernity that is clean, indifferent and available at all hours.</p>
+
+<p>If we turn up the colour temperature and increase the humidity to the point of saturation, we arrive at <strong>「Florence at Sunset」</strong>. This is a reading list about golden light, baked red-brick walls and an excess of passion. It evokes the moment when Stendhal syndrome takes hold, when the city at dusk becomes so beautiful that it makes one dizzy. Here, you might open E. M. Forster's <em>A Room with a View</em>, or André Aciman's <em>Call Me by Your Name</em>. Despite their entirely different plots, they share the same highly saturated sensory experience: the sweltering heat of summer, the juice of peaches and desire that has nowhere to go.</p>
+
+<p>Yet heat does not always signify passion. Sometimes, it signifies a kind of <strong>highly saturated despair</strong>, rather like David Hockney's fractured swimming pools.</p>
+
+<p>This is an atmosphere belonging to the glaring Californian sun, the smell of chlorine disinfectant and the indifference concealed behind sunglasses. It belongs to Los Angeles, to the middle classes, and, more than anything, it is a literary manifestation of Vaporwave.</p>
+
+<p>In Joan Didion's <em>Play It as It Lays</em>, you are a wandering ghost at a Hollywood party; in Bret Easton Ellis's <em>Less Than Zero</em>, you are confronted with human relationships in Beverly Hills as cold as the tiles of a swimming pool. And the origins of all this can be traced back to F. Scott Fitzgerald's <em>The Great Gatsby</em>.</p>
+
+<p>Think of the moment Gatsby dies in his own swimming pool. The oppressive heat of that summer and the coolness of the water constitute one of the saddest sensory contrasts in the history of American literature.</p>
+
+<p>Finally, when you have grown weary of urban neon lights and Californian sunshine, perhaps you need to retreat to <strong>「A Lighthouse in the North Atlantic」</strong>. This is a reading list dominated by greyish blue, filled with the damp, salty air and the tactile sensation of a chunky knitted jumper.</p>
+
+<p>When you are in pursuit of a kind of ascetic clarity, wishing to escape the clamour of social life, Virginia Woolf's <em>To the Lighthouse</em>, or <em>In the Depths of the Ocean</em>, which depicts the lives of lighthouse keepers on a remote island, would be the ideal points of entry.</p>
+
+<p>But if you would rather experience a more profound cold, one that penetrates right into your bones, open Jón Kalman Stefánsson's <em>Fish Have No Feet</em> or his <em>Heaven and Hell</em> trilogy. Under his pen, the wind of the Scandinavian Peninsula is a violent corpse, and the ocean a deity that claims lives.</p>
+
+<p>Here, reading is no longer a form of entertainment. Rather, it becomes a dialogue, amidst the roaring sea winds, with some immense and uncontrollable force of nature. As the title of the book suggests, in the face of such a cruel natural world, we are all fish unable to set foot on land.</p>
+
+<p>This is the charm of Vibe Reading. In a world governed by rigorous logic and saturated with algorithmic recommendations, the ability to sensitively perceive and give a name to an atmosphere may well be one of our last remaining, unquantifiable privileges.</p>
+
+<p>So, the next time you choose a book, perhaps you might try ignoring the bestseller lists and the reviews printed on its jacket, and instead ask yourself:</p>
+
+<p><em>What sort of atmosphere do I wish to read tonight?</em></p>
+
+<p>Charchie</p>
+
+<p>14/01/2026</p>
+
+<p><em>Written on a rare, dazzlingly sunny day in London.</em></p>
+    </div>
+  </article>
+  <footer class="reader-footer">
+    <svg class="ink-trail" data-footprint-trail="cat" aria-hidden="true" focusable="false"></svg>
+    <a href="../blog.html">← Back to Blog</a>
+  </footer>
+</main>
+<script src="../assets/js/blog.js" defer></script>
+</body>
+</html>

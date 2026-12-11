@@ -47,7 +47,6 @@ button:focus-visible, .timeline-scroll:focus-visible { outline: 2px solid #8e654
 .math-note { text-align: right; color: #725d49; margin: 15px 3px 0; font: 12px/1.6 Georgia, serif; }
 .formula { display: block; font-size: 13px; }
 .formula sup { font-size: .73em; line-height: 0; }
-.scale-note { font-style: italic; }
 .landscape { display: none; }
 .ready .plot { min-width: max(810px, var(--labels-width, 0px)); height: 372px; }
 .ready .landscape { display: block; position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }

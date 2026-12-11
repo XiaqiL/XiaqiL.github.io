@@ -9,7 +9,6 @@
   const years = svg.querySelector('.years');
   const connections = svg.querySelector('.connections');
   const tip = document.querySelector('.annotation');
-  const yearNote = document.querySelector('.scale-note');
   const start = monthStart(scale.start);
   const split = monthStart(scale.breakpoint);
   const entries = Array.from(plot.querySelectorAll('li'), item => ({
@@ -177,9 +176,6 @@
     document.documentElement.lang = fr ? 'fr' : 'en';
     labels.forEach(label => { label.textContent = fr ? label.dataset.fr : label.dataset.en; });
     dates.forEach(date => { date.textContent = fr ? frenchDate.format(monthStart(date.dateTime)) : date.dataset.en; });
-    const year = scale.breakpoint.slice(0, 4);
-    yearNote.textContent = fr ? 'Position horizontale normalisée · Échelle temporelle élargie à partir de ' + year + '.'
-      : 'Normalised horizontal position · Time axis expanded from ' + year + '.';
     document.querySelector('.masthead nav').setAttribute('aria-label', fr ? 'Navigation principale' : 'Main navigation');
     scroller.setAttribute('aria-label', fr ? 'Chronologie de formation et d’expérience' : 'Education and experience timeline');
     for (const button of languageGroup.querySelectorAll('button')) {

@@ -95,6 +95,9 @@
 /* Homepage additions: institutional links, field notes, language, London. */
 .education a { color:inherit; text-decoration:none; text-underline-offset:4px; }
 .education a:hover { color:var(--rust); text-decoration:underline; }
+.journal-nav { display:flex; align-items:center; gap:clamp(10px,2vw,24px); }
+.journal-nav .journal-link { color:var(--ink); }
+.journal-nav .journal-link:hover { color:var(--rust); }
 .top-actions { display:flex; align-items:center; gap:24px; }
 .language-switch { display:flex; align-items:center; gap:3px; border-left:1px solid #b8ad8c88; padding-left:19px; }
 .language-switch button { font:18px var(--pixel); color:#837b60; border:0; background:transparent; padding:6px; cursor:pointer; }
@@ -218,7 +221,12 @@ body.london-active .xiaqi-bubble { visibility:hidden; opacity:0; }
     <header class="topline">
       <svg class="woodland-footprint-trail" data-footprint-trail="deer" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" height="32"></svg>
       <a class="wordmark" href="#home" aria-label="Xiaqi Liang, home"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzNiI+PHBhdGggZD0iTTEyIDE5aDhsMiAxM2MtNCAzLTkgMy0xMiAweiIgZmlsbD0iI2Q1Yjc4MyIgc3Ryb2tlPSIjNjk0NTJkIiBzdHJva2Utd2lkdGg9IjEuNCIvPjxwYXRoIGQ9Ik0yIDE5QzEgNyAxMCAyIDE3IDNjOSAxIDE0IDcgMTMgMTYtOCA0LTE5IDQtMjggMFoiIGZpbGw9IiNhMjQ4MmQiIHN0cm9rZT0iIzY5NDUyZCIgc3Ryb2tlLXdpZHRoPSIxLjQiLz48cGF0aCBkPSJtNyAxMyAzLTNtNS00IDEgNG03IDEgMyA0bS0xMCAwLTIgMiIgc3Ryb2tlPSIjZjdlOGJhIiBzdHJva2Utd2lkdGg9IjMiLz48cGF0aCBkPSJNMyAxOXExMy00IDI2IDAiIHN0cm9rZT0iIzY5NDUyZCIgZmlsbD0ibm9uZSIvPjwvc3ZnPgo=" alt="" width="29" height="32"></a>
-      <a class="home-link" href="#home" aria-current="page">HOME <span aria-hidden="true">✦</span></a>
+      <div class="top-actions">
+        <nav class="journal-nav" aria-label="Main navigation">
+          <a class="home-link" href="#home" aria-current="page">HOME <span aria-hidden="true">✦</span></a>
+          <a class="home-link journal-link" href="blog.html">BLOG</a>
+        </nav>
+      </div>
     </header>
     <main id="home">
       <section class="garden" aria-label="An interactive illustrated mushroom garden">
@@ -515,8 +523,7 @@ body.london-active .xiaqi-bubble { visibility:hidden; opacity:0; }
   };
 
   // Keep the existing home control and add a compact language switch beside it.
-  const actions = document.createElement('div'); actions.className='top-actions';
-  home.replaceWith(actions); actions.append(home);
+  const actions = home.closest('.top-actions');
   const switcher=document.createElement('div'); switcher.id='language-switch'; switcher.className='language-switch';
   switcher.setAttribute('role','group'); switcher.setAttribute('aria-label','Language / Langue');
   ['en','fr'].forEach(code=>{

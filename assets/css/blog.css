@@ -75,6 +75,14 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
   .article-page { --rail-width:50px; --rail-right:4px; --rail-bottom:max(10px,env(safe-area-inset-bottom)); }
   .essay-text { font-size:18px; line-height:1.73; }
 }
+@media (max-width: 460px) {
+  .gallery .masthead, .article-page .masthead {
+    flex-wrap: wrap;
+    gap: 0 12px;
+    padding-block: 8px;
+  }
+  .masthead > nav { margin-left: auto; }
+}
 @media(max-width:405px) {
   .article-page { --rail-width:37px; --rail-right:3px; }
   .essay-text { font-size:17px; }

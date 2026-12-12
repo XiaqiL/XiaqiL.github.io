@@ -1,0 +1,72 @@
+@font-face {
+  font-family: VT323;
+  src: url("../blog/gallery/vt323.woff") format("woff");
+  font-display: swap;
+}
+body {
+  --paper: #f5ecd5;
+  --pixel: VT323, "Courier New", monospace;
+  min-height: 100svh;
+  position: relative;
+  isolation: isolate;
+}
+body::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+  top: 29px;
+  right: max(0px, calc((100% - 1260px) / 2));
+  width: min(45%, 515px);
+  height: clamp(184px, 26vw, 329px);
+  background: url("../blog/gallery/mushroom-plate.webp") right top / contain no-repeat;
+  filter: sepia(.24) saturate(.72);
+  opacity: .31;
+}
+@media (max-width: 699px) {
+  body::before { top: 54px; width: min(62%, 300px); height: 180px; opacity: .27; }
+}
+html[lang="en"] [data-copy][lang="fr"],
+html[lang="fr"] [data-copy][lang="en"] { display: none; }
+
+.masthead { position: relative; min-height: 62px; border: 0; }
+.masthead .signature, h1 { color: #394631; }
+.masthead nav { font: 20px/1 var(--pixel); }
+.masthead nav a[aria-current] { text-decoration: none; }
+.top-actions, .languages { display: flex; align-items: center; }
+.top-actions { gap: clamp(14px, 2vw, 25px); }
+.languages { gap: 5px; border-left: 1px solid var(--line); padding-left: 13px; }
+.languages[hidden] { display: none; }
+.languages button {
+  padding: 5px 3px; border: 0; background: none;
+  color: var(--secondary); font: 17px/1 var(--pixel); cursor: pointer;
+}
+.languages [aria-pressed="true"] { color: var(--accent); text-decoration: underline; text-underline-offset: 4px; }
+.trail { display: block; width: 100%; height: 32px; pointer-events: none; }
+.masthead .trail { position: absolute; left: 0; bottom: -16px; }
+main { padding-block: clamp(36px, 5vw, 72px); }
+h1 { margin: 0 0 clamp(24px, 3vw, 42px); font: 400 clamp(46px, 5.2vw, 68px)/1 var(--pixel); }
+.archive-layout {
+  display: grid; grid-template-columns: minmax(0, 62ch) min(34%, 340px);
+  align-items: start; justify-content: space-between; gap: clamp(32px, 5vw, 76px);
+  font-size: clamp(17px, 1.4vw, 19px); line-height: 1.65;
+}
+.recollections p { margin: 0; }
+.recollections p + p { margin-top: 1em; }
+.recollections a { text-decoration-color: #ae9076; }
+.recollections a:hover, .recollections a:focus-visible { text-decoration-color: currentColor; }
+figure { margin: 0; }
+figure img { width: 100%; height: auto; display: block; }
+figcaption { margin-top: .65em; color: var(--secondary); font: italic 14px/1.5 var(--serif); }
+main > .trail { margin-top: clamp(28px, 4vw, 56px); }
+@media (max-width: 760px) {
+  .archive-layout { grid-template-columns: 1fr; gap: 26px; }
+  figure { width: min(100%, 340px); }
+}
+@media (max-width: 660px) {
+  .masthead { flex-wrap: wrap; gap: 2px 12px; padding-block: 10px; }
+  .masthead .signature { font-size: 17px; }
+  .masthead nav { gap: 12px; font-size: 18px; }
+  .top-actions { margin-left: auto; gap: 9px; }
+  .languages { padding-left: 5px; gap: 1px; }
+}

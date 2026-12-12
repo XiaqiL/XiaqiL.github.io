@@ -143,6 +143,11 @@ body.london-settled .london-wind { display:none; }
   .fungus-note[open]{width:min(220px,75vw);z-index:8}.fungus-note p{font-size:14px;line-height:1.4}
   .weather-options{max-width:460px;gap:2px}.weather-options button{padding:8px 3px;font-size:16px;letter-spacing:0}.weather-options #london-mode{margin-left:0}
 }
+@media (max-width:400px) {
+  .journal-nav { gap:7px; }
+  .top-actions { gap:6px; }
+  .language-switch { padding-left:4px; }
+}
 @media (max-width:370px) { .weather-options{padding:4px;gap:0}.weather-options button{font-size:14px}.fungus-note{width:135px}.language-switch button{font-size:16px} }
 @media (prefers-reduced-motion:reduce) {
  .fungus-note{transition:none}
@@ -227,6 +232,7 @@ body.london-active .xiaqi-bubble { visibility:hidden; opacity:0; }
           <a class="home-link" href="#home" aria-current="page">HOME <span aria-hidden="true">✦</span></a>
           <a class="home-link journal-link" href="blog.html">BLOG</a>
           <a class="home-link journal-link" href="cv.html">CV</a>
+          <a class="home-link journal-link" href="archive.html">ARCHIVE</a>
         </nav>
       </div>
     </header>

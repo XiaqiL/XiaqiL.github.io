@@ -38,11 +38,18 @@ def gallery_card(place, moment):
     cover = escape(relpath(moment['cover'], folder))
     number = escape(moment['number'])
     identifier = f"{Path(place['page']).stem}-{number}-title"
+    location = f'''<span data-fr="{escape(moment['locationFr'])}">{escape(moment['location'])}</span>'''
+    metadata = location
+    if not place.get('galleryLocationOnly'):
+        metadata = f'<span>Moment {number}</span><span>{location}</span>'
+        if 'readingMinutes' in moment:
+            minutes = int(moment['readingMinutes'])
+            metadata += f'<span data-fr="{minutes} min de lecture">{minutes} min read</span>'
     return f'''    <article class="essay-card">
       <a class="card-link" href="{url}" aria-labelledby="{identifier}">
         <div class="card-plate"><img class="card-cover" src="{cover}" alt=""></div>
         <div class="card-copy">
-          <p class="metadata"><span>Moment {number}</span><span><span data-fr="{escape(moment['locationFr'])}">{escape(moment['location'])}</span></span></p>
+          <p class="metadata">{metadata}</p>
           <h2 id="{identifier}" lang="en">{escape(moment['title'])}</h2>
           <span class="read-link"><span data-fr="Lire le Moment">Read Moment</span> <span aria-hidden="true">↗</span></span>
         </div>

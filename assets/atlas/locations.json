@@ -3,8 +3,10 @@
     "name": "London", "fr": "Londres", "page": "atlas/london.html", "kind": "city",
     "longitude": -0.1276, "latitude": 51.5072,
     "label": [-55, -12, "end"], "compactLabel": [-64, 21, "start"],
+    "galleryLocationOnly": true,
     "moments": [
-      {"number": "01", "title": "Farewell, Miss Anna", "page": "atlas/london/farewell-miss-anna.html", "cover": "downloads/atlas_london02.png", "location": "Mayfair, London", "locationFr": "Mayfair, Londres"}
+      {"number": "01", "title": "Farewell, Miss Anna", "page": "atlas/london/farewell-miss-anna.html", "cover": "downloads/atlas_london02.png", "location": "Mayfair", "locationFr": "Mayfair"},
+      {"number": "02", "title": "The Long Days of Exam Season", "page": "atlas/london/the-long-days-of-exam-season.html", "cover": "downloads/atlas_london03.png", "location": "Hyde Park", "locationFr": "Hyde Park", "readingMinutes": 3}
     ]
   },
   {

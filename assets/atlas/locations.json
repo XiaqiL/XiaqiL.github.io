@@ -1,0 +1,60 @@
+[
+  {
+    "name": "London", "fr": "Londres", "page": "atlas/london.html", "kind": "city",
+    "longitude": -0.1276, "latitude": 51.5072,
+    "label": [-55, -12, "end"], "compactLabel": [-64, 21, "start"],
+    "moments": [
+      {"number": "01", "title": "Farewell, Miss Anna", "page": "atlas/london/farewell-miss-anna.html", "cover": "downloads/atlas_london01.png", "location": "Mayfair, London", "locationFr": "Mayfair, Londres"}
+    ]
+  },
+  {
+    "name": "Hastings", "fr": "Hastings", "page": "atlas/hastings.html", "kind": "city",
+    "longitude": 0.5736, "latitude": 50.8552,
+    "label": [36, 11, "start"], "compactLabel": [43, 26, "start"], "moments": []
+  },
+  {
+    "name": "Paris", "fr": "Paris", "page": "atlas/paris.html", "kind": "city",
+    "longitude": 2.3522, "latitude": 48.8566,
+    "label": [17, 43, "start"], "compactLabel": [30, 72, "start"], "moments": []
+  },
+  {
+    "name": "Jersey", "fr": "Jersey", "page": "atlas/jersey.html", "kind": "region",
+    "longitude": -2.135, "latitude": 49.214,
+    "label": [-68, 34, "end"], "compactLabel": [-59, 68, "start"], "moments": []
+  },
+  {
+    "name": "Glasgow", "fr": "Glasgow", "page": "atlas/glasgow.html", "kind": "city",
+    "longitude": -4.2518, "latitude": 55.8642,
+    "label": [-12, -79, "end"], "compactLabel": [38, -71, "start"], "moments": []
+  },
+  {
+    "name": "Edinburgh", "fr": "Édimbourg", "page": "atlas/edinburgh.html", "kind": "city",
+    "longitude": -3.1883, "latitude": 55.9533,
+    "label": [36, -44, "start"], "compactLabel": [62, -34, "start"], "moments": []
+  },
+  {
+    "name": "Northern Ireland", "fr": "Irlande du Nord", "page": "atlas/northern-ireland.html", "kind": "region",
+    "longitude": -6.68, "latitude": 54.64,
+    "label": [-62, -45, "end"], "compactLabel": [-46, -100, "start"], "moments": []
+  },
+  {
+    "name": "Saint Petersburg", "fr": "Saint-Pétersbourg", "page": "atlas/saint-petersburg.html", "kind": "city",
+    "longitude": 30.3158, "latitude": 59.9343,
+    "label": [24, -23, "start"], "compactLabel": [55, -4, "start"], "moments": []
+  },
+  {
+    "name": "Hangzhou", "fr": "Hangzhou", "page": "atlas/hangzhou.html", "kind": "city",
+    "longitude": 120.1551, "latitude": 30.2741,
+    "label": [-42, 23, "end"], "compactLabel": [-25, 16, "end"], "moments": []
+  },
+  {
+    "name": "Shanghai", "fr": "Shanghai", "page": "atlas/shanghai.html", "kind": "city",
+    "longitude": 121.4737, "latitude": 31.2304,
+    "label": [38, -19, "start"], "compactLabel": [25, -31, "end"], "moments": []
+  },
+  {
+    "name": "Hong Kong", "fr": "Hong Kong", "page": "atlas/hong-kong.html", "kind": "city",
+    "longitude": 114.1694, "latitude": 22.3193,
+    "label": [34, 24, "start"], "compactLabel": [2, 55, "end"], "moments": []
+  }
+]

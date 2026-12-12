@@ -124,6 +124,10 @@ body.london-settled .london-wind { display:none; }
   .top-actions { gap:6px; }
   .language-switch { padding-left:4px; }
 }
+@media (max-width: 370px) {
+  .page > .topline { height: auto; min-height: 65px; flex-wrap: wrap; row-gap: 0; padding-block: 4px; }
+  .topline .top-actions { max-width: 100%; margin-left: auto; flex-wrap: wrap; justify-content: flex-end; gap: 2px 6px; }
+}
 @media (max-width:370px) { .weather-options{padding:4px;gap:0}.weather-options button{font-size:14px}.language-switch button{font-size:16px} }
 @media (prefers-reduced-motion:reduce) {
  body.london-active .page,body.london-active #weather{animation:none;opacity:0}
@@ -209,6 +213,7 @@ body.london-active .xiaqi-bubble { visibility:hidden; opacity:0; }
           <a class="home-link journal-link" href="blog.html">BLOG</a>
           <a class="home-link journal-link" href="cv.html">CV</a>
           <a class="home-link journal-link" href="archive.html">ARCHIVE</a>
+          <a class="home-link journal-link" href="atlas.html">ATLAS</a>
         </nav>
       </div>
     </header>

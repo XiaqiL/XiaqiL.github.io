@@ -1,0 +1,40 @@
+.atlas-main { padding: clamp(20px, 3.2vh, 36px) 0 22px; }
+.atlas-main h1 {
+  margin-block: 0 12px; color: #3e4c36;
+  font: 400 clamp(44px, 4.7vw, 65px)/1 var(--pixel);
+}
+.travel-map {
+  display: block; position: relative; margin: 0 auto; overflow: hidden;
+  width: min(94%, 1552px); height: min(76vw, clamp(420px, calc(100svh - 188px), 850px));
+  border: 1px solid #aa9b78; outline: 1px solid #c7b995; outline-offset: 3px;
+  background: #e9e1c9; cursor: grab; user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.travel-map.interactive { touch-action: none; }
+.travel-map.dragging { cursor: grabbing; }
+.travel-map:focus-visible { outline: 2px solid #835d43; }
+.geography { pointer-events: none; }
+.geo-label { font-family: var(--serif); fill: #6d694a; opacity: .72; }
+.geo-label.continent { font-size: 30px; letter-spacing: .24em; font-variant: small-caps; }
+.geo-label.region { font-size: 15px; letter-spacing: .16em; font-style: italic; }
+.geo-label.water, .geo-label.small-water { font-size: 18px; letter-spacing: .13em; fill: #586e64; font-style: italic; }
+.geo-label.small-water { font-size: 12px; }
+.destination { cursor: pointer; color: #483729; outline: none; }
+.destination .leader { stroke: #806349; stroke-width: .8; fill: none; opacity: .86; pointer-events: none; }
+.destination .point-hit, .destination .label-hit { fill: transparent; }
+.destination .ink-dot { fill: #ae583b; stroke: #fbefcd; stroke-width: 1.15; pointer-events: none; }
+.destination .place-name {
+  font: 16px Georgia, 'Times New Roman', serif; fill: currentColor;
+  dominant-baseline: central; stroke: #f3e8cc; stroke-width: 3.3px;
+  paint-order: stroke; stroke-linejoin: round;
+}
+.destination[data-kind="region"] .place-name { font-style: italic; }
+.destination:hover, .destination:focus-visible { color: #893b24; }
+.destination:hover .ink-dot, .destination:focus-visible .ink-dot { fill: #86351d; stroke-width: 1.7; }
+.destination:hover .place-name, .destination:focus-visible .place-name { text-decoration: underline; }
+.destination:focus-visible .label-hit { stroke: #86583b; stroke-width: 1; }
+@media (max-width: 700px) {
+  .travel-map { width: calc(100% - 24px); height: clamp(345px, 100vw, 525px); }
+  .destination .place-name { font-size: 14px; }
+  .atlas-main h1 { margin-bottom: 16px; }
+}

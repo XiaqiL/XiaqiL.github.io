@@ -82,6 +82,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
     padding-block: 8px;
   }
   .masthead > nav { margin-left: auto; }
+  .masthead .top-actions { max-width: 100%; flex-wrap: wrap; justify-content: flex-end; row-gap: 2px; }
 }
 @media(max-width:405px) {
   .article-page { --rail-width:37px; --rail-right:3px; }

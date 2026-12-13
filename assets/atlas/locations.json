@@ -16,7 +16,8 @@
     "label": [36, 11, "start"], "compactLabel": [43, 26, "start"],
     "galleryLocationOnly": true,
     "moments": [
-      {"number": "01", "title": "Late Winter: 1st Visit", "page": "atlas/hastings/late-winter-1st-visit.html", "cover": "downloads/atlas_hastings02.png", "location": "one of the Turkish restaurants", "locationFr": "l’un des restaurants turcs", "readingMinutes": 3}
+      {"number": "01", "title": "Late Winter: 1st Visit", "page": "atlas/hastings/late-winter-1st-visit.html", "cover": "downloads/atlas_hastings02.png", "location": "one of the Turkish restaurants", "locationFr": "l’un des restaurants turcs", "readingMinutes": 3},
+      {"number": "02", "title": "Early Summer: 2nd Visit", "page": "atlas/hastings/early-summer-2nd-visit.html", "cover": "downloads/atlas_hastings01.png", "location": "Alexandar’s", "locationFr": "Alexandar’s", "readingMinutes": 5}
     ]
   },
   {

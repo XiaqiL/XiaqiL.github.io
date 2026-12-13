@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140" fill="none" stroke="#706049" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+  <!-- The sail-like fins and twin pelvic filaments give the angelfish its silhouette. -->
+  <path d="M46 64Q31 57 14 48Q15 62 19 67Q14 76 12 86Q30 83 46 74"/>
+  <path d="M17 53L40 65M18 60L37 67M17 81L39 73M22 75L39 71" stroke-width=".65"/>
+  <path d="M43 64C57 58 66 44 79 38Q96 33 104 46Q113 57 124 59L128 64L122 67L126 68Q119 76 107 77Q101 88 87 90C69 88 57 78 44 74Q47 67 43 64Z"/>
+  <path d="M50 61C53 41 47 20 34 8C51 13 61 29 75 29Q87 28 94 37M50 77C52 91 47 111 37 124Q55 113 66 103Q79 94 89 91"/>
+  <path stroke-width=".75" d="M40 13Q56 28 57 54M48 18Q63 34 62 48M61 27Q68 35 68 43M43 117Q59 99 59 84M54 108Q65 98 67 87M61 103Q72 96 76 90"/>
+  <path d="M101 80C100 90 91 102 81 116Q74 127 72 133M106 78Q103 94 89 110Q84 116 83 121"/>
+  <path d="M62 50Q67 65 60 80L64 82Q73 67 67 45M81 38Q90 62 77 87L83 89Q98 62 87 37M102 45Q108 53 109 62L113 69Q112 55 109 52" stroke-width=".85" fill="#706049" fill-opacity=".09"/>
+  <path d="M107 58Q100 67 107 75M100 69Q92 69 84 78Q94 78 101 73M122 67L117 67" stroke-width=".9"/>
+  <circle cx="114" cy="59" r="2.8"/><circle cx="114.5" cy="59" r="1.1" fill="#706049" stroke="none"/>
+</svg>

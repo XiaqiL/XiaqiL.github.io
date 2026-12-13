@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 115" fill="none" stroke="#79654e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Fantail goldfish: a deep body and two long, folded lobes of the caudal fin. -->
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .tail { transform-origin: 94px 63px; animation: wave 2.2s ease-in-out infinite alternate; }
+      @keyframes wave { to { transform: scaleX(.94) skewY(-2deg); } }
+    }
+  </style>
+  <g class="tail">
+  <path d="M95 57C77 57 73 38 55 30S29 29 16 15C19 36 25 48 46 52Q66 55 69 62C55 63 48 57 30 60Q18 63 10 60C21 77 44 80 64 74C55 82 42 88 29 87C53 105 81 84 97 68"/>
+  <path stroke-width=".72" d="M88 60C70 54 67 37 49 32Q28 28 20 21M80 60Q68 47 50 42T24 31M69 62Q49 52 34 45M84 67Q65 70 49 66T19 65M64 74Q45 80 29 74M89 70Q68 92 44 91"/>
+  </g>
+  <path d="M93 57C103 53 104 39 117 32Q139 19 165 30C178 36 185 44 191 48Q198 49 199 53L194 56L198 58Q194 64 187 65C179 82 157 93 137 89Q114 87 102 74Q96 68 92 68Q97 63 93 57Z"/>
+  <path d="M106 43Q108 30 99 19Q110 23 116 17L123 14Q135 17 146 26M129 87Q126 98 115 105Q114 91 116 81M176 68Q165 73 154 86Q169 85 177 75"/>
+  <path d="M109 35L104 23M114 31L112 22M120 29L119 19M127 27L126 18M118 99L122 87M158 83L173 71M168 41Q158 49 161 61Q161 72 172 76M194 56L187 57" stroke-width=".8"/>
+  <circle cx="180" cy="45.5" r="4.3"/><circle cx="181" cy="45.5" r="1.65" fill="#79654e" stroke="none"/>
+  <path d="M108 54q1 6 6 6t7-7m-6-4q1 5 6 5t7-6m-8-4q2 5 7 5t7-6m-12 17q1 5 6 5t7-7m-4-7q1 5 6 5t7-6m-5-8q2 5 7 5m-8 12q2 5 7 5t7-6m-22 11q2 5 7 4t7-6m-26 4q2 5 7 5" stroke-width=".65"/>
+</svg>

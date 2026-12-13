@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 100" fill="none" stroke="#675f47" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+  <!-- European perch: forked tail, spiny dorsal fin and tapered flank bars. -->
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .tail { transform-origin: 55px 54px; animation: beat 1.5s ease-in-out infinite alternate; }
+      @keyframes beat { to { transform: scaleX(.91) skewY(2deg); } }
+    }
+  </style>
+  <g class="tail">
+    <path d="M56 49C45 47 29 38 14 29Q15 44 25 52Q18 61 12 74C30 71 46 61 57 59"/>
+    <path stroke-width=".7" d="M51 52Q32 47 18 34M50 54Q31 51 24 46M50 56Q31 60 17 70M48 56L24 64"/>
+  </g>
+  <path d="M53 49C70 47 88 31 115 28C143 24 165 28 184 35Q198 40 209 48L204 51L209 53Q200 61 183 66C157 79 133 80 111 75C84 68 67 59 53 59Q57 54 53 49Z"/>
+  <path d="M103 30Q106 24 107 18L111 21L116 11L120 17L127 7L131 15L138 6L142 15L149 9L153 19L159 13L163 27M77 42Q80 28 85 23L88 26L94 18L98 21L102 18L105 29"/>
+  <path d="M95 71Q88 77 79 77Q83 68 86 66M134 78Q127 88 116 89Q118 82 121 77M167 57Q156 60 145 70Q155 71 168 63"/>
+  <path stroke-width=".75" d="M109 26L107 19M116 26L116 13M124 26L127 10M132 25L138 9M141 25L148 12M151 25L158 16M82 39L86 26M89 35L94 21M119 86L127 78M149 68L164 60"/>
+  <path d="M179 37C174 43 171 55 177 62Q180 65 185 63M204 51L196 52"/>
+  <circle cx="190" cy="43" r="3.3"/><circle cx="190.5" cy="43" r="1.3" fill="#675f47" stroke="none"/>
+  <path d="M65 53C85 49 103 43 125 42S153 41 166 43" stroke-width=".7" stroke-dasharray="3 2.4"/>
+  <path d="M91 39Q94 45 93 51L98 36M107 33Q112 41 111 53Q117 43 115 30M126 29Q130 39 129 51Q136 40 134 28M145 29Q150 37 148 47Q155 39 153 30M162 32L164 42L168 34" fill="#675f47" fill-opacity=".09" stroke-width=".75"/>
+  <path d="M101 57q3 2 5-1m5 1q3 2 5-1m4 5q3 2 5-1m3-4q3 2 5-1m4 5q3 2 5-1m-28 4q3 2 5-1" stroke-width=".65"/>
+</svg>

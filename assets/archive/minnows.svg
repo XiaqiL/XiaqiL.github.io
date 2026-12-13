@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 205 92" fill="none" stroke="#64674f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <g id="minnow">
+      <path d="M18 14Q10 10 3 6L7 15L2 24Q11 22 18 18C32 19 42 24 55 22Q67 20 76 14Q70 8 56 8Q43 8 32 12Q24 15 18 14Z"/>
+      <path d="M37 11L39 4Q45 5 49 8M42 22L37 26L36 21M61 10Q57 15 62 20M22 16Q43 16 54 13" stroke-width=".8"/>
+      <circle cx="68" cy="12.5" r="1.25" fill="#64674f" stroke="none"/>
+    </g>
+  </defs>
+  <use href="#minnow" transform="translate(7 22) rotate(6) scale(.83)"/>
+  <use href="#minnow" transform="translate(69 49) rotate(-5) scale(.94)"/>
+  <use href="#minnow" transform="translate(112 18) rotate(-4) scale(1.05)"/>
+</svg>

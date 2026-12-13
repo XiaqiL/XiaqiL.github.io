@@ -13,7 +13,11 @@
   {
     "name": "Hastings", "fr": "Hastings", "page": "atlas/hastings.html", "kind": "city",
     "longitude": 0.5736, "latitude": 50.8552,
-    "label": [36, 11, "start"], "compactLabel": [43, 26, "start"], "moments": []
+    "label": [36, 11, "start"], "compactLabel": [43, 26, "start"],
+    "galleryLocationOnly": true,
+    "moments": [
+      {"number": "01", "title": "Late Winter: 1st Visit", "page": "atlas/hastings/late-winter-1st-visit.html", "cover": "downloads/atlas_hastings02.png", "location": "one of the Turkish restaurants", "locationFr": "l’un des restaurants turcs", "readingMinutes": 3}
+    ]
   },
   {
     "name": "Paris", "fr": "Paris", "page": "atlas/paris.html", "kind": "city",

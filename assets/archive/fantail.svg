@@ -5,8 +5,9 @@
       .tail { transform-origin: 94px 63px; animation: wave 2.2s ease-in-out infinite alternate; }
       @keyframes wave { to { transform: scaleX(.94) skewY(-2deg); } }
     }
+    .tail:target { animation: none; }
   </style>
-  <g class="tail">
+  <g class="tail" id="still">
   <path d="M95 57C77 57 73 38 55 30S29 29 16 15C19 36 25 48 46 52Q66 55 69 62C55 63 48 57 30 60Q18 63 10 60C21 77 44 80 64 74C55 82 42 88 29 87C53 105 81 84 97 68"/>
   <path stroke-width=".72" d="M88 60C70 54 67 37 49 32Q28 28 20 21M80 60Q68 47 50 42T24 31M69 62Q49 52 34 45M84 67Q65 70 49 66T19 65M64 74Q45 80 29 74M89 70Q68 92 44 91"/>
   </g>

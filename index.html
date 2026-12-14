@@ -289,12 +289,12 @@ body.london-active .xiaqi-bubble { visibility:hidden; opacity:0; }
         <h2 class="small-label" id="updates-title">Announcements</h2>
         <ul>
           <li>
-            <time datetime="2026-12-13">13 Dec 2026</time>
-            <a href="atlas/hastings/early-summer-2nd-visit.html">ATLAS · Hastings 02 — <cite lang="en">Early Summer: 2nd Visit</cite></a>
+            <time datetime="2026-12-14">14 Dec 2026</time>
+            <a href="atlas/paris/the-classics-department-of-an-engineering-school.html">ATLAS · Paris 01 — <cite lang="en">The ‘Classics’ Department of an Engineering School</cite></a>
           </li>
           <li>
-            <time datetime="2026-12-12">12 Dec 2026</time>
-            <a href="archive.html" id="archive-update">Archive page updated</a>
+            <time datetime="2026-12-13">13 Dec 2026</time>
+            <a href="atlas/hastings/early-summer-2nd-visit.html">ATLAS · Hastings 02 — <cite lang="en">Early Summer: 2nd Visit</cite></a>
           </li>
         </ul>
       </section>
@@ -526,7 +526,7 @@ body.london-active .xiaqi-bubble { visibility:hidden; opacity:0; }
   const text = {
     en: {
       home:'HOME', research:'RESEARCH INTERESTS', interests:['Dynamic games','Market microstructure','Machine learning'],
-      updates:'Announcements', archiveUpdate:'Archive page updated',
+      updates:'Announcements',
       weather:{sun:'Sunlight',autumn:'Autumn',rain:'Rain',snow:'Snow'}, london:'LONDON',
       pause:'Pause', play:'Play', pauseLabel:'Pause animations', playLabel:'Resume animations',
       homeLabel:'Xiaqi Liang, home', garden:'An interactive illustrated mushroom garden',
@@ -541,7 +541,7 @@ body.london-active .xiaqi-bubble { visibility:hidden; opacity:0; }
     },
     fr: {
       home:'ACCUEIL', research:'AXES DE RECHERCHE', interests:['Jeux dynamiques','Microstructure des marchés','Apprentissage automatique'],
-      updates:'Actualités', archiveUpdate:'Mise à jour des archives',
+      updates:'Actualités',
       weather:{sun:'Soleil',autumn:'Automne',rain:'Pluie',snow:'Neige'}, london:'LONDRES',
       pause:'Pause', play:'Reprendre', pauseLabel:'Mettre les animations en pause', playLabel:'Reprendre les animations',
       homeLabel:'Xiaqi Liang, accueil', garden:'Une illustration interactive de champignons',
@@ -594,7 +594,6 @@ body.london-active .xiaqi-bubble { visibility:hidden; opacity:0; }
     document.querySelector('.wordmark').setAttribute('aria-label',t.homeLabel);
     document.getElementById('interests-title').textContent=t.research;
     document.getElementById('updates-title').textContent=t.updates;
-    document.getElementById('archive-update').textContent=t.archiveUpdate;
     const dateFormat = new Intl.DateTimeFormat(language === 'fr' ? 'fr-FR' : 'en-GB', {
       day:'numeric', month:'short', year:'numeric', timeZone:'UTC'
     });

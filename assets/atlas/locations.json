@@ -23,7 +23,11 @@
   {
     "name": "Paris", "fr": "Paris", "page": "atlas/paris.html", "kind": "city",
     "longitude": 2.3522, "latitude": 48.8566,
-    "label": [17, 43, "start"], "compactLabel": [30, 72, "start"], "moments": []
+    "label": [17, 43, "start"], "compactLabel": [30, 72, "start"],
+    "galleryLocationOnly": true,
+    "moments": [
+      {"number": "01", "title": "The ‘Classics’ Department of an Engineering School", "page": "atlas/paris/the-classics-department-of-an-engineering-school.html", "cover": "downloads/atalas_paris01.png", "location": "Palaiseau, Île-de-France", "locationFr": "Palaiseau, Île-de-France", "readingMinutes": 7}
+    ]
   },
   {
     "name": "Jersey", "fr": "Jersey", "page": "atlas/jersey.html", "kind": "region",

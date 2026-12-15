@@ -104,3 +104,21 @@ button:focus-visible, .timeline-scroll:focus-visible { outline: 2px solid #8e654
   .math-note { text-align: left; }
 }
 @media (prefers-reduced-motion: reduce) { .annotation { transition: none; transform: none; } }
+
+.math-note { position: relative; }
+.hop-link {
+  position: absolute; left: 0; top: 50%; transform: translateY(-50%);
+  display: flex; align-items: center; gap: 12px; width: 48px; height: 58px;
+  color: #774e35; font: 21px/1 var(--pixel); text-decoration: none; white-space: nowrap;
+}
+.hop-link svg { flex: 0 0 44px; width: 44px; transform: rotate(-11deg); }
+.hop-link span { opacity: 0; pointer-events: none; }
+.hop-link:is(:hover,:focus-visible) span { opacity: 1; }
+.hop-link:is(:hover,:focus-visible) svg { transform: translateY(-3px) rotate(-4deg); }
+.hop-link:focus-visible { outline: 2px dashed currentColor; outline-offset: 4px; }
+@media (prefers-reduced-motion: no-preference) {
+  .hop-link svg, .hop-link span { transition: transform .22s, opacity .22s; }
+}
+@media (max-width: 660px) {
+  .hop-link { position: static; transform: none; margin-bottom: 10px; }
+}

@@ -27,7 +27,8 @@
     "galleryLocationOnly": true,
     "moments": [
       {"number": "01", "title": "The ‘Classics’ Department of an Engineering School", "page": "atlas/paris/the-classics-department-of-an-engineering-school.html", "cover": "downloads/atalas_paris01.png", "location": "Palaiseau, Île-de-France", "locationFr": "Palaiseau, Île-de-France", "readingMinutes": 7},
-      {"number": "02", "title": "Mes amis", "page": "atlas/paris/mes-amis.html", "cover": "downloads/atlas_paris02.png", "location": "ENSAE Cafeteria", "locationFr": "Cafétéria de l’ENSAE", "readingMinutes": 3}
+      {"number": "02", "title": "Mes amis", "page": "atlas/paris/mes-amis.html", "cover": "downloads/atlas_paris02.png", "location": "ENSAE Cafeteria", "locationFr": "Cafétéria de l’ENSAE", "readingMinutes": 3},
+      {"number": "03", "title": "Mes amis (2)", "page": "atlas/paris/mes-amis-2.html", "cover": "downloads/atlas_paris03.png", "location": "ENSAE Cafeteria", "locationFr": "Cafétéria de l’ENSAE", "readingMinutes": 5}
     ]
   },
   {
